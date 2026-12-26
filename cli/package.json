@@ -1,0 +1,9 @@
+{
+  "name": "androtesting",
+  "version": "0.1.0",
+  "description": "Run Android app tests on real phones from the command line or a build server.",
+  "type": "module",
+  "bin": { "androtesting": "androtesting.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.mjs\"" }
+}

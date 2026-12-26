@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#1a0f1f">
+<title>Tests d’apps Android sur de vrais téléphones · AndroTesting</title>
+<meta name="description" content="Lancez des tests automatisés de votre app Android sur de vrais téléphones partout dans le monde, depuis le web, la ligne de commande ou votre CI. Ou gagnez un petit complément en hébergeant des tests.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://androtesting.online/fr">
+<link rel="alternate" hreflang="en" href="https://androtesting.online/">
+<link rel="alternate" hreflang="fr" href="https://androtesting.online/fr">
+<link rel="alternate" hreflang="de" href="https://androtesting.online/de">
+<link rel="alternate" hreflang="es" href="https://androtesting.online/es">
+<link rel="alternate" hreflang="pt" href="https://androtesting.online/pt">
+<link rel="alternate" hreflang="x-default" href="https://androtesting.online/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AndroTesting">
+<meta property="og:title" content="Tests d’apps Android sur de vrais téléphones · AndroTesting">
+<meta property="og:description" content="Lancez des tests automatisés de votre app Android sur de vrais téléphones partout dans le monde, depuis le web, la ligne de commande ou votre CI. Ou gagnez un petit complément en hébergeant des tests.">
+<meta property="og:url" content="https://androtesting.online/fr">
+<meta property="og:image" content="https://androtesting.online/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un téléphone affiche l’écran d’accueil de son propriétaire, pendant que le test d’un développeur tourne sur un écran virtuel derrière">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://androtesting.online/#org",
+      "name": "AndroTesting",
+      "url": "https://androtesting.online/",
+      "logo": "https://androtesting.online/apple-touch-icon.png"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://androtesting.online/#site",
+      "name": "AndroTesting",
+      "url": "https://androtesting.online/",
+      "publisher": { "@id": "https://androtesting.online/#org" },
+      "inLanguage": ["en", "fr", "de", "es", "pt"]
+    },
+    {
+      "@type": "Service",
+      "name": "Android app testing on real phones",
+      "serviceType": "Mobile app testing",
+      "provider": { "@id": "https://androtesting.online/#org" },
+      "areaServed": "Worldwide",
+      "description": "Automated tests of Android apps on real phones owned by people around the world, from the web, a command-line tool or CI, with a screenshot of every step."
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="landing.css">
+<script defer src="landing.js"></script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="/" aria-label="Accueil AndroTesting">
+    <svg viewBox="0 0 20 28" width="15" height="21" aria-hidden="true"><rect x="1.5" y="1.5" width="17" height="25" rx="4" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="5" y="5" width="10" height="13" rx="1.5" fill="#ff8fa3"/></svg>
+    AndroTesting
+  </a>
+  <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav class="links" id="links" aria-label="Principal">
+    <a href="#developers">Développeurs</a>
+    <a href="#hosts">Hôtes</a>
+    <a href="#safety">Sécurité</a>
+    <a href="#faq">Questions</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="band hero">
+  <div class="hero-copy">
+    <h1>De vrais téléphones Android, prêtés par leurs propriétaires.</h1>
+    <p class="lead">Les développeurs testent leurs apps sur de vrais téléphones partout dans le monde. Les propriétaires continuent d’utiliser leur téléphone normalement, et gagnent un peu pour chaque minute où un test tourne sur un écran virtuel.</p>
+    <div class="ctas">
+      <a class="btn" href="#developers">Tester votre app</a>
+      <a class="btn line" href="#hosts">Devenir hôte</a>
+    </div>
+  </div>
+
+  <figure class="art" aria-label="Un téléphone affiche l’écran d’accueil de son propriétaire, pendant que le test d’un développeur tourne sur un écran virtuel derrière">
+    <svg viewBox="0 0 680 770" aria-hidden="true">
+      <defs>
+        <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3058"/><stop offset="1" stop-color="#231528"/></linearGradient>
+        <linearGradient id="ghost" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c1b33"/><stop offset="1" stop-color="#21142a"/></linearGradient>
+        <clipPath id="scr"><rect x="92" y="148" width="216" height="452" rx="28"/></clipPath>
+      </defs>
+
+      <g transform="translate(80 70)">
+      <circle cx="380" cy="300" r="250" fill="#211426"/>
+      <circle cx="380" cy="300" r="170" fill="#251729"/>
+
+      <!-- the virtual screen -->
+      <g class="virtual">
+        <rect x="300" y="40" width="236" height="476" rx="32" fill="url(#ghost)" stroke="#ff8fa3" stroke-width="2.5" stroke-dasharray="9 8"/>
+        <rect x="324" y="74" width="188" height="150" rx="12" fill="#fbeef2"/>
+        <rect x="324" y="74" width="188" height="34" rx="12" fill="#ff8fa3"/>
+        <rect x="324" y="96" width="188" height="12" fill="#ff8fa3"/>
+        <rect x="338" y="122" width="160" height="22" rx="5" fill="#fff" stroke="#e3cfd8"/>
+        <rect x="338" y="152" width="160" height="22" rx="5" fill="#fff" stroke="#e3cfd8"/>
+        <rect x="338" y="184" width="160" height="26" rx="13" fill="#2a0f1e"/>
+        <text x="418" y="202" text-anchor="middle" class="t-btn">Se connecter</text>
+        <g class="steps">
+          <g><text x="328" y="262" class="t-tick">✓</text><text x="352" y="262" class="t-step">open app</text><text x="510" y="262" text-anchor="end" class="t-time">1.2 s</text></g>
+          <g><text x="328" y="298" class="t-tick">✓</text><text x="352" y="298" class="t-step">type into “Email”</text></g>
+          <g><text x="328" y="334" class="t-tick">✓</text><text x="352" y="334" class="t-step">tap “Sign in”</text></g>
+          <g><text x="328" y="370" class="t-tick">✓</text><text x="352" y="370" class="t-step">check “Welcome”</text></g>
+          <g><rect x="324" y="396" width="188" height="44" rx="10" fill="#ff8fa3"/><text x="342" y="424" class="t-pass">Réussi</text><text x="496" y="424" text-anchor="end" class="t-passtime">14.8 s</text></g>
+        </g>
+      </g>
+
+      <!-- the owner's phone -->
+      <ellipse cx="206" cy="622" rx="150" ry="14" fill="#100912"/>
+      <rect x="78" y="134" width="244" height="480" rx="40" fill="#0e0811"/>
+      <path d="M118 134h164a40 40 0 0 1 40 40" fill="none" stroke="#5a4366" stroke-width="2"/>
+      <path d="M78 174a40 40 0 0 1 40-40" fill="none" stroke="#6d5479" stroke-width="2"/>
+      <rect x="322" y="236" width="5" height="64" rx="2" fill="#2a1d30"/>
+      <rect x="322" y="316" width="5" height="34" rx="2" fill="#2a1d30"/>
+      <g clip-path="url(#scr)">
+        <rect x="92" y="148" width="216" height="452" fill="url(#wall)"/>
+        <circle cx="300" cy="560" r="140" fill="#2e1c36"/>
+        <circle cx="120" cy="610" r="90" fill="#1d1122"/>
+        <rect x="104" y="178" width="192" height="50" rx="14" fill="#fbeef2"/>
+        <circle cx="126" cy="203" r="9" fill="#ff8fa3"/>
+        <text x="142" y="199" class="t-ntitle">Test en cours</text>
+        <text x="142" y="216" class="t-nbody">Sur l’écran virtuel</text>
+        <text x="200" y="306" text-anchor="middle" class="t-clock">21:40</text>
+        <text x="200" y="334" text-anchor="middle" class="t-date">Dimanche 21 décembre</text>
+        <g fill="#f4e9f0" opacity=".85">
+          <rect x="114" y="470" width="38" height="38" rx="11"/><rect x="164" y="470" width="38" height="38" rx="11"/><rect x="214" y="470" width="38" height="38" rx="11"/><rect x="262" y="470" width="38" height="38" rx="11" fill="#ff8fa3"/>
+          <rect x="114" y="526" width="38" height="38" rx="11"/><rect x="164" y="526" width="38" height="38" rx="11"/><rect x="214" y="526" width="38" height="38" rx="11"/><rect x="262" y="526" width="38" height="38" rx="11"/>
+        </g>
+      </g>
+      <circle cx="200" cy="162" r="6" fill="#0e0811"/>
+
+      </g>
+      <!-- labels -->
+      <path d="M596 70v28" stroke="#ff8fa3" stroke-width="2"/>
+      <text x="670" y="30" text-anchor="end" class="t-label rose">Écran virtuel</text>
+      <text x="670" y="58" text-anchor="end" class="t-sub">le test d’un développeur</text>
+      <text x="158" y="736" class="t-label">Votre écran</text>
+      <text x="158" y="762" class="t-sub">intact</text>
+    </svg>
+  </figure>
+</section>
+
+<section class="band dev" id="developers">
+  <div class="head">
+    <p class="kicker">Pour les développeurs</p>
+    <h2>Décrivez ce que ferait un utilisateur. Recevez ce qu’il verrait.</h2>
+    <p class="sub">Envoyez un APK ou collez un lien Google Play, décrivez les étapes en mots simples, et obtenez un résultat réussi ou échoué avec une capture d’écran de chaque étape. Depuis le site, la ligne de commande ou votre serveur de build.</p>
+  </div>
+
+  <ol class="track">
+    <li><b>Ajoutez votre app</b><span>Envoyez un APK, ou collez un lien Google Play : le téléphone installe les apps Play gratuites directement depuis le store, exactement comme vos utilisateurs.</span></li>
+    <li><b>Écrivez les étapes</b><span>Un court script en mots simples : ouvrir l’app, taper du texte, toucher, vérifier que quelque chose est à l’écran, attendre, faire une capture. Jusqu’à 200 étapes.</span></li>
+    <li><b>Lisez le résultat</b><span>Réussi ou échoué, la durée de chaque étape, une capture après chaque étape, et la trace du plantage si votre app a planté.</span></li>
+  </ol>
+
+  <div class="codes">
+    <figure class="code">
+      <figcaption>login.txt</figcaption>
+<pre><span class="m"># Signs in and checks the home screen</span>
+open app
+type <span class="s">"ada@example.com"</span> into <span class="s">"Email"</span>
+type <span class="s">"correct horse"</span> into <span class="s">"Password"</span>
+tap <span class="s">"Sign in"</span>
+wait 3 seconds
+check <span class="s">"Welcome, Ada"</span> is visible
+check <span class="s">"Wrong password"</span> is not visible
+screenshot</pre>
+    </figure>
+    <figure class="code">
+      <figcaption>Depuis un terminal ou votre serveur de build</figcaption>
+<pre>androtesting run --app app-release.apk \
+    --script login.txt --junit report.xml
+<span class="ok">Passed</span> <span class="m">· exit code 0</span>
+
+androtesting run --play \
+    https://play.google.com/store/apps/details?id=com.example.app \
+    --script login.txt --keep 7d</pre>
+    </figure>
+  </div>
+
+  <dl class="facts">
+    <div><dt>Accès à Google Play</dt><dd>Testez la version publiée sur Google Play, à partir de son lien. Seuls les téléphones avec Google Play reçoivent ces tests.</dd></div>
+    <div><dt>Des apps qui continuent de tourner</dt><dd>Laissez votre app sur le téléphone jusqu’à 30 jours après son test, toujours active : podomètres, rappels, synchronisation. Testez à nouveau la même copie plus tard.</dd></div>
+    <div><dt>Choisissez le téléphone</dt><dd>N’importe quel téléphone libre, une version d’Android précise, ou un téléphone en particulier. Votre test attend son tour jusqu’à ce qu’un téléphone se libère.</dd></div>
+    <div><dt>Conçu pour l’intégration continue</dt><dd>Un outil en ligne de commande avec des codes de sortie clairs et des rapports JUnit, plus des clés d’API pour les serveurs de build.</dd></div>
+    <div><dt>Payez uniquement le temps de test</dt><dd>L’usage compte les secondes pendant lesquelles les tests ont vraiment tourné. Un test qui n’a pas pu tourner, ou qu’un téléphone a abandonné, ne coûte rien.</dd></div>
+    <div><dt>Respectueux des propriétaires</dt><dd>Les tests tournent sur un écran virtuel séparé et s’arrêtent quand le propriétaire verrouille son téléphone. Vous ne voyez jamais son écran personnel.</dd></div>
+  </dl>
+
+  <div class="panel">
+    <div>
+      <h3>Qui peut tester</h3>
+      <p>Chaque compte développeur est vérifié à la main avant de pouvoir lancer des tests. Nous acceptons les développeurs disposant d’un compte Google Play Console valide. Les comptes qui tentent d’abuser des téléphones des gens sont fermés et signalés.</p>
+    </div>
+    <a class="btn" href="/app#/signup">Créer un compte développeur</a>
+  </div>
+</section>
+
+<section class="band host" id="hosts">
+  <div class="head">
+    <p class="kicker">Pour les hôtes</p>
+    <h2>Votre téléphone a du temps libre. Faites-le rapporter un peu.</h2>
+    <p class="sub">Installez l’app AndroTesting, terminez une configuration de 5 minutes, et votre téléphone exécute les tests des développeurs sur un écran virtuel pendant que vous continuez à l’utiliser normalement. Vous êtes payé pour le temps que votre téléphone passe à tester.</p>
+  </div>
+
+  <div class="money">
+    <div class="fig"><b>$1.00</b><span>Bonus de configuration, ajouté à votre solde dès que vous terminez la configuration. Une fois par personne et une fois par téléphone.</span></div>
+    <div class="fig"><b>$5.00</b><span>Le solde à partir duquel vous pouvez retirer vos gains.</span></div>
+    <ul class="earn">
+      <li>Vous gagnez pour chaque minute où votre téléphone exécute des tests.</li>
+      <li>Plus votre téléphone est déverrouillé, en Wi-Fi et avec l’app active, plus il a de chances de recevoir des tests.</li>
+      <li>Votre tableau de bord affiche le temps de test de chaque jour, votre solde et chaque paiement.</li>
+    </ul>
+  </div>
+
+  <aside class="honest" aria-labelledby="honest">
+    <h3 id="honest">Un complément de revenu, pas un emploi.</h3>
+    <p>AndroTesting est un moyen de gagner un peu d’argent en plus avec un téléphone que vous avez déjà. Ce n’est pas fait pour remplacer un emploi ni un autre revenu. Ce que vous gagnez dépend du nombre de tests envoyés par les développeurs et de la disponibilité de votre téléphone, et cela change d’une semaine à l’autre. Certaines semaines, il peut y avoir peu de tests, voire aucun. <b>Nous ne garantissons aucun montant, et nous n’offrons pas de revenu à temps plein.</b></p>
+  </aside>
+
+  <h3 class="h3">Pour commencer</h3>
+  <ol class="track six">
+    <li><b>Télécharger l’app</b><span>Ci-dessous, directement depuis ce site.</span></li>
+    <li><b>Accepter les conditions</b><span>Lisez d’abord exactement ce qu’implique le fait d’être hôte.</span></li>
+    <li><b>Se connecter avec Google</b><span>Pour que vos gains restent les vôtres, même sur un nouveau téléphone.</span></li>
+    <li><b>Activer les options pour les développeurs</b><span>L’app indique exactement où toucher selon votre marque.</span></li>
+    <li><b>Associer avec le débogage sans fil</b><span>Un code à 6 chiffres, saisi dans la notification de l’app.</span></li>
+    <li><b>Laisser l’app active</b><span>Autorisez-la en arrière-plan, et recevez votre $1.00.</span></li>
+  </ol>
+
+  <div class="download" id="download">
+    <div>
+      <h3>AndroTesting pour Android</h3>
+      <p>Nécessite Android 11 ou plus récent, le Wi-Fi et un compte Google. Aucun ordinateur requis.</p>
+      <details>
+        <summary>Comment installer une app depuis un site web</summary>
+        <ol>
+          <li>Touchez <b>Télécharger l’app</b> et ouvrez le fichier une fois téléchargé.</li>
+          <li>Si Android indique que l’installation depuis votre navigateur est bloquée, touchez <b>Paramètres</b> et activez <b>Autoriser cette source</b>.</li>
+          <li>Revenez en arrière et touchez <b>Installer</b>, puis <b>Ouvrir</b>.</li>
+        </ol>
+      </details>
+    </div>
+    <a class="btn" href="/download/AndroTesting.apk" download>Télécharger l’app</a>
+  </div>
+</section>
+
+<section class="band safety" id="safety">
+  <div class="head">
+    <p class="kicker">Sécurité et confidentialité</p>
+    <h2>Votre téléphone reste le vôtre.</h2>
+    <p class="sub">Tout est conçu pour que les tests ne vous dérangent pas, et que vous gardiez le contrôle.</p>
+  </div>
+
+  <dl class="facts">
+    <div><dt>Des développeurs vérifiés</dt><dd>Chaque développeur est approuvé à la main, avec un compte Google Play Console valide. Quiconque tente quelque chose de nuisible est exclu et signalé.</dd></div>
+    <div><dt>Un écran virtuel séparé</dt><dd>Les tests tournent sur leur propre écran. Ils ne s’ouvrent pas sur le vôtre, et les développeurs ne voient que des images de cet écran virtuel.</dd></div>
+    <div><dt>Pause dès que vous verrouillez</dt><dd>Les tests n’ont lieu que lorsque votre téléphone est déverrouillé et allumé, et s’arrêtent quand vous le verrouillez.</dd></div>
+    <div><dt>Supprimez tout, à tout moment</dt><dd>L’app d’un développeur peut rester au maximum 30 jours. Supprimez-la depuis votre tableau de bord quand vous voulez. Votre choix l’emporte toujours.</dd></div>
+    <div><dt>Partez quand vous voulez</dt><dd>Aucun contrat. Désinstallez AndroTesting à tout moment et tout s’arrête.</dd></div>
+    <div><dt>Aucun mot de passe partagé</dt><dd>Vous vous connectez sur l’écran de Google lui-même. Nous recevons votre nom et votre adresse e-mail, jamais votre mot de passe.</dd></div>
+  </dl>
+
+  <h3 class="h3" id="permissions">Chaque autorisation demandée, et pourquoi</h3>
+  <dl class="perms">
+    <div><dt>Débogage sans fil (association)</dt><dd>Permet à l’assistant de l’app d’installer l’app testée, de la lancer sur l’écran virtuel puis de la supprimer. Il n’utilise que votre propre téléphone, sur votre Wi-Fi.</dd></div>
+    <div><dt>Notifications</dt><dd>Indique quand un test est en cours, vous permet de saisir le code d’association pendant la configuration, et vous prévient si le téléphone a besoin de vous après un redémarrage.</dd></div>
+    <div><dt>Fonctionner en arrière-plan (batterie)</dt><dd>Empêche Android de fermer l’app pour économiser la batterie, pour ne pas manquer de tests. Les tests n’ont toujours lieu que lorsque le téléphone est allumé.</dd></div>
+    <div><dt>Démarrer après un redémarrage</dt><dd>Relance l’app après que vous avez éteint puis rallumé le téléphone, pour continuer à gagner sans l’ouvrir.</dd></div>
+    <div><dt>Démarrage automatique (certaines marques)</dt><dd>Sur les téléphones comme Xiaomi, Tecno, Infinix, Oppo et Vivo, empêche l’économiseur de batterie de la marque d’arrêter l’app.</dd></div>
+    <div><dt>Internet et état du Wi-Fi</dt><dd>Communique avec notre serveur pour recevoir les tests et envoyer les résultats, et détecte votre retour sur le Wi-Fi pour se reconnecter.</dd></div>
+    <div><dt>Réactiver le débogage sans fil</dt><dd>Accordée par l’assistant après l’association, pour que l’app puisse le réactiver après un redémarrage, sur les réseaux Wi-Fi que vous avez déjà autorisés.</dd></div>
+    <div><dt>Votre compte Google</dt><dd>Votre nom et votre adresse e-mail, pour que vos gains vous appartiennent.</dd></div>
+  </dl>
+  <p class="note">Ce que nous recevons de votre téléphone : son modèle et sa version d’Android, ainsi que les résultats et les images des tests sur l’écran virtuel. L’app ne lit pas vos messages, photos, contacts ni fichiers.</p>
+</section>
+
+<section class="band faq" id="faq">
+  <h2>Questions</h2>
+  <div class="qas">
+    <details><summary>Combien puis-je gagner en tant qu’hôte ?</summary><p>Cela dépend du nombre de tests envoyés par les développeurs et de la fréquence à laquelle votre téléphone est déverrouillé, allumé et en Wi-Fi avec l’app active. C’est un petit complément, il varie, et nous ne pouvons promettre aucun montant. Vous commencez avec le bonus de configuration de $1.00, et vous pouvez retirer vos gains à partir de $5.00.</p></details>
+    <details><summary>Les tests vont-ils ralentir ou utiliser mon téléphone pendant que je m’en sers ?</summary><p>Les tests tournent sur un écran virtuel, vous pouvez donc continuer à utiliser votre téléphone. Ils consomment un peu de batterie, de stockage et de données internet, comme n’importe quelle app. Les tests s’arrêtent quand vous verrouillez le téléphone.</p></details>
+    <details><summary>Un développeur peut-il voir mon écran ou mes fichiers ?</summary><p>Non. Les développeurs ne reçoivent que les résultats et les images de l’écran virtuel de test. Votre propre écran, vos messages, photos et fichiers ne sont jamais envoyés.</p></details>
+    <details><summary>Et si je ne veux pas d’une app sur mon téléphone ?</summary><p>Supprimez-la depuis votre tableau de bord, ou comme n’importe quelle autre app. Les apps des développeurs peuvent rester au maximum 30 jours, et votre choix l’emporte toujours.</p></details>
+    <details><summary>Quels téléphones peuvent être hôtes ?</summary><p>Android 11 ou plus récent, avec le Wi-Fi et un compte Google. Les émulateurs ne peuvent pas être hôtes.</p></details>
+    <details><summary>Quelles apps les développeurs peuvent-ils tester depuis Google Play ?</summary><p>Les apps gratuites disponibles pour les téléphones de test sur Google Play. Collez le lien ou le nom du paquet ; le téléphone l’installe depuis Google Play et la supprime ensuite, sauf si vous demandez qu’elle reste.</p></details>
+    <details><summary>Qui peut s’inscrire en tant que développeur ?</summary><p>Tout le monde peut créer un compte, explorer et créer des clés d’API tout de suite. Le lancement de tests s’ouvre une fois votre compte vérifié, y compris un compte Google Play Console valide.</p></details>
+  </div>
+</section>
+
+<section class="ends">
+  <div class="end">
+    <h2>Vous créez des apps ?</h2>
+    <p>Testez-les sur de vrais téléphones Android.</p>
+    <a class="btn" href="/app#/signup">Créer un compte développeur</a>
+  </div>
+  <div class="end rose">
+    <h2>Vous avez un téléphone Android ?</h2>
+    <p>Gagnez un petit complément, en commençant par $1.00.</p>
+    <a class="btn dark" href="#download">Télécharger l’app hôte</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="band foot">
+  <span>© <span id="year">2026</span> AndroTesting</span>
+  <nav class="langs" aria-label="Langue"><a href="/en" lang="en">English</a><a href="/fr" lang="fr" aria-current="page">Français</a><a href="/de" lang="de">Deutsch</a><a href="/es" lang="es">Español</a><a href="/pt" lang="pt">Português</a></nav>
+  <nav aria-label="Pied de page"><a href="#developers">Développeurs</a><a href="#hosts">Hôtes</a><a href="#permissions">Autorisations</a><a href="/app">Se connecter</a></nav>
+</footer>
+</body>
+</html>

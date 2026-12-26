@@ -1,0 +1,5 @@
+- open app
+- type "Ada" into "Name"
+- tap "Greet"
+- check "Hello, Bob!" is visible
+- screenshot

@@ -1,0 +1,7 @@
+# The sample app greets whoever is typed in.
+- open app
+- type "Ada" into "Name"
+- tap "Greet"
+- check "Hello, Ada!" is visible
+- check "Goodbye" is not visible
+- screenshot

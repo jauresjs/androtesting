@@ -1,0 +1,2 @@
+open app
+wait 30 seconds

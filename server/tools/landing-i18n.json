@@ -1,0 +1,842 @@
+{
+ "AndroTesting home": {
+  "fr": "Accueil AndroTesting",
+  "de": "AndroTesting Startseite",
+  "es": "Inicio de AndroTesting",
+  "pt": "Início do AndroTesting"
+ },
+ "Menu": {
+  "fr": "Menu",
+  "de": "Menü",
+  "es": "Menú",
+  "pt": "Menu"
+ },
+ "Main": {
+  "fr": "Principal",
+  "de": "Hauptmenü",
+  "es": "Principal",
+  "pt": "Principal"
+ },
+ "Developers": {
+  "fr": "Développeurs",
+  "de": "Entwickler",
+  "es": "Desarrolladores",
+  "pt": "Desenvolvedores"
+ },
+ "Hosts": {
+  "fr": "Hôtes",
+  "de": "Gastgeber",
+  "es": "Anfitriones",
+  "pt": "Anfitriões"
+ },
+ "Safety": {
+  "fr": "Sécurité",
+  "de": "Sicherheit",
+  "es": "Seguridad",
+  "pt": "Segurança"
+ },
+ "Questions": {
+  "fr": "Questions",
+  "de": "Fragen",
+  "es": "Preguntas",
+  "pt": "Perguntas"
+ },
+ "Sign in": {
+  "fr": "Se connecter",
+  "de": "Anmelden",
+  "es": "Iniciar sesión",
+  "pt": "Entrar"
+ },
+ "Real Android phones, lent by the people who own them.": {
+  "fr": "De vrais téléphones Android, prêtés par leurs propriétaires.",
+  "de": "Echte Android-Handys, verliehen von den Menschen, denen sie gehören.",
+  "es": "Teléfonos Android reales, prestados por sus propios dueños.",
+  "pt": "Celulares Android reais, emprestados por quem é dono deles."
+ },
+ "Developers run their app tests on real phones around the world. The owners keep using their phones as usual, and earn a little for every minute a test runs on a virtual screen.": {
+  "fr": "Les développeurs testent leurs apps sur de vrais téléphones partout dans le monde. Les propriétaires continuent d’utiliser leur téléphone normalement, et gagnent un peu pour chaque minute où un test tourne sur un écran virtuel.",
+  "de": "Entwickler testen ihre Apps auf echten Handys in aller Welt. Die Besitzer nutzen ihr Handy ganz normal weiter und verdienen etwas für jede Minute, in der ein Test auf einem virtuellen Bildschirm läuft.",
+  "es": "Los desarrolladores prueban sus apps en teléfonos reales de todo el mundo. Los dueños siguen usando su teléfono como siempre y ganan un poco por cada minuto que una prueba se ejecuta en una pantalla virtual.",
+  "pt": "Desenvolvedores testam seus apps em celulares reais pelo mundo todo. Os donos continuam usando o celular normalmente e ganham um pouco por cada minuto em que um teste roda numa tela virtual."
+ },
+ "Test your app": {
+  "fr": "Tester votre app",
+  "de": "App testen",
+  "es": "Prueba tu app",
+  "pt": "Teste seu app"
+ },
+ "Become a host": {
+  "fr": "Devenir hôte",
+  "de": "Gastgeber werden",
+  "es": "Hazte anfitrión",
+  "pt": "Seja um anfitrião"
+ },
+ "A phone showing its owner’s home screen, while a developer’s test runs on a virtual screen behind it": {
+  "fr": "Un téléphone affiche l’écran d’accueil de son propriétaire, pendant que le test d’un développeur tourne sur un écran virtuel derrière",
+  "de": "Ein Handy zeigt den Startbildschirm seines Besitzers, während dahinter der Test eines Entwicklers auf einem virtuellen Bildschirm läuft",
+  "es": "Un teléfono muestra la pantalla de inicio de su dueño, mientras la prueba de un desarrollador se ejecuta detrás, en una pantalla virtual",
+  "pt": "Um celular mostra a tela inicial do dono, enquanto o teste de um desenvolvedor roda atrás, numa tela virtual"
+ },
+ "Passed": {
+  "fr": "Réussi",
+  "de": "Bestanden",
+  "es": "Superada",
+  "pt": "Aprovado"
+ },
+ "Test running": {
+  "fr": "Test en cours",
+  "de": "Test läuft",
+  "es": "Prueba en curso",
+  "pt": "Teste em andamento"
+ },
+ "On the virtual screen": {
+  "fr": "Sur l’écran virtuel",
+  "de": "Auf dem virtuellen Bildschirm",
+  "es": "En la pantalla virtual",
+  "pt": "Na tela virtual"
+ },
+ "Sunday, 21 December": {
+  "fr": "Dimanche 21 décembre",
+  "de": "Sonntag, 21. Dezember",
+  "es": "Domingo, 21 de diciembre",
+  "pt": "Domingo, 21 de dezembro"
+ },
+ "Virtual screen": {
+  "fr": "Écran virtuel",
+  "de": "Virtueller Bildschirm",
+  "es": "Pantalla virtual",
+  "pt": "Tela virtual"
+ },
+ "a developer’s test": {
+  "fr": "le test d’un développeur",
+  "de": "Test eines Entwicklers",
+  "es": "la prueba de un desarrollador",
+  "pt": "o teste de um desenvolvedor"
+ },
+ "Your screen": {
+  "fr": "Votre écran",
+  "de": "Ihr Bildschirm",
+  "es": "Tu pantalla",
+  "pt": "Sua tela"
+ },
+ "untouched": {
+  "fr": "intact",
+  "de": "unberührt",
+  "es": "intacta",
+  "pt": "intocada"
+ },
+ "For developers": {
+  "fr": "Pour les développeurs",
+  "de": "Für Entwickler",
+  "es": "Para desarrolladores",
+  "pt": "Para desenvolvedores"
+ },
+ "Write what a user would do. Get back what they would see.": {
+  "fr": "Décrivez ce que ferait un utilisateur. Recevez ce qu’il verrait.",
+  "de": "Schreiben Sie auf, was ein Nutzer tun würde. Sehen Sie, was er sehen würde.",
+  "es": "Escribe lo que haría un usuario. Recibe lo que vería.",
+  "pt": "Escreva o que um usuário faria. Receba o que ele veria."
+ },
+ "Upload an APK or paste a Google Play link, describe the steps in plain words, and get a pass or fail with a screenshot of every step. From the website, the command line, or your build server.": {
+  "fr": "Envoyez un APK ou collez un lien Google Play, décrivez les étapes en mots simples, et obtenez un résultat réussi ou échoué avec une capture d’écran de chaque étape. Depuis le site, la ligne de commande ou votre serveur de build.",
+  "de": "Laden Sie eine APK hoch oder fügen Sie einen Google-Play-Link ein, beschreiben Sie die Schritte in einfachen Worten und erhalten Sie „bestanden“ oder „fehlgeschlagen“ mit einem Screenshot jedes Schritts. Über die Website, die Kommandozeile oder Ihren Build-Server.",
+  "es": "Sube un APK o pega un enlace de Google Play, describe los pasos con palabras sencillas y recibe un resultado de éxito o fallo con una captura de cada paso. Desde la web, la línea de comandos o tu servidor de compilación.",
+  "pt": "Envie um APK ou cole um link do Google Play, descreva os passos em palavras simples e receba aprovado ou reprovado, com uma captura de tela de cada passo. Pelo site, pela linha de comando ou pelo seu servidor de build."
+ },
+ "Add your app": {
+  "fr": "Ajoutez votre app",
+  "de": "App hinzufügen",
+  "es": "Añade tu app",
+  "pt": "Adicione seu app"
+ },
+ "Upload an APK, or paste a Google Play link: the phone installs free Play apps straight from the store, exactly as your users get them.": {
+  "fr": "Envoyez un APK, ou collez un lien Google Play : le téléphone installe les apps Play gratuites directement depuis le store, exactement comme vos utilisateurs.",
+  "de": "Laden Sie eine APK hoch oder fügen Sie einen Google-Play-Link ein: Das Handy installiert kostenlose Play-Apps direkt aus dem Store, genau wie Ihre Nutzer.",
+  "es": "Sube un APK o pega un enlace de Google Play: el teléfono instala las apps gratuitas directamente desde la tienda, tal como las reciben tus usuarios.",
+  "pt": "Envie um APK ou cole um link do Google Play: o celular instala apps gratuitos direto da loja, exatamente como seus usuários recebem."
+ },
+ "Write the steps": {
+  "fr": "Écrivez les étapes",
+  "de": "Schritte schreiben",
+  "es": "Escribe los pasos",
+  "pt": "Escreva os passos"
+ },
+ "A short script in plain words: open the app, type, tap, check that something is on screen, wait, take a screenshot. Up to 200 steps.": {
+  "fr": "Un court script en mots simples : ouvrir l’app, taper du texte, toucher, vérifier que quelque chose est à l’écran, attendre, faire une capture. Jusqu’à 200 étapes.",
+  "de": "Ein kurzes Skript in einfachen Worten: App öffnen, tippen, antippen, prüfen, ob etwas auf dem Bildschirm ist, warten, Screenshot machen. Bis zu 200 Schritte.",
+  "es": "Un guion corto con palabras sencillas: abrir la app, escribir, tocar, comprobar que algo aparece en pantalla, esperar, hacer una captura. Hasta 200 pasos.",
+  "pt": "Um roteiro curto em palavras simples: abrir o app, digitar, tocar, conferir se algo aparece na tela, esperar, tirar uma captura. Até 200 passos."
+ },
+ "Read the result": {
+  "fr": "Lisez le résultat",
+  "de": "Ergebnis lesen",
+  "es": "Lee el resultado",
+  "pt": "Veja o resultado"
+ },
+ "Pass or fail, the time each step took, a screenshot after each step, and the crash trace if your app crashed.": {
+  "fr": "Réussi ou échoué, la durée de chaque étape, une capture après chaque étape, et la trace du plantage si votre app a planté.",
+  "de": "Bestanden oder fehlgeschlagen, die Dauer jedes Schritts, ein Screenshot nach jedem Schritt und der Absturzbericht, falls Ihre App abgestürzt ist.",
+  "es": "Éxito o fallo, el tiempo de cada paso, una captura después de cada paso y el registro del cierre si tu app falló.",
+  "pt": "Aprovado ou reprovado, o tempo de cada passo, uma captura após cada passo e o registro do erro se o app travar."
+ },
+ "From a terminal or your build server": {
+  "fr": "Depuis un terminal ou votre serveur de build",
+  "de": "Im Terminal oder auf Ihrem Build-Server",
+  "es": "Desde una terminal o tu servidor de compilación",
+  "pt": "Pelo terminal ou pelo seu servidor de build"
+ },
+ "Google Play access": {
+  "fr": "Accès à Google Play",
+  "de": "Zugriff auf Google Play",
+  "es": "Acceso a Google Play",
+  "pt": "Acesso ao Google Play"
+ },
+ "Test the build that is live on Google Play, from its link. Only phones with Google Play take those tests.": {
+  "fr": "Testez la version publiée sur Google Play, à partir de son lien. Seuls les téléphones avec Google Play reçoivent ces tests.",
+  "de": "Testen Sie die Version, die auf Google Play live ist, direkt über ihren Link. Nur Handys mit Google Play übernehmen diese Tests.",
+  "es": "Prueba la versión publicada en Google Play desde su enlace. Solo los teléfonos con Google Play reciben esas pruebas.",
+  "pt": "Teste a versão publicada no Google Play a partir do link. Só celulares com Google Play recebem esses testes."
+ },
+ "Apps that keep running": {
+  "fr": "Des apps qui continuent de tourner",
+  "de": "Apps, die weiterlaufen",
+  "es": "Apps que siguen funcionando",
+  "pt": "Apps que continuam rodando"
+ },
+ "Leave your app on the phone for up to 30 days after its test, still running: step counters, reminders, sync. Test the same copy again later.": {
+  "fr": "Laissez votre app sur le téléphone jusqu’à 30 jours après son test, toujours active : podomètres, rappels, synchronisation. Testez à nouveau la même copie plus tard.",
+  "de": "Lassen Sie Ihre App bis zu 30 Tage nach dem Test auf dem Handy weiterlaufen: Schrittzähler, Erinnerungen, Synchronisierung. Testen Sie dieselbe Kopie später erneut.",
+  "es": "Deja tu app en el teléfono hasta 30 días después de su prueba, funcionando: contadores de pasos, recordatorios, sincronización. Vuelve a probar la misma copia más tarde.",
+  "pt": "Deixe seu app no celular por até 30 dias após o teste, ainda rodando: contadores de passos, lembretes, sincronização. Teste a mesma cópia de novo depois."
+ },
+ "Pick the phone": {
+  "fr": "Choisissez le téléphone",
+  "de": "Handy auswählen",
+  "es": "Elige el teléfono",
+  "pt": "Escolha o celular"
+ },
+ "Any free phone, a given Android version, or one exact phone. Your test waits in line until one is free.": {
+  "fr": "N’importe quel téléphone libre, une version d’Android précise, ou un téléphone en particulier. Votre test attend son tour jusqu’à ce qu’un téléphone se libère.",
+  "de": "Irgendein freies Handy, eine bestimmte Android-Version oder ein ganz bestimmtes Handy. Ihr Test wartet, bis eines frei ist.",
+  "es": "Cualquier teléfono libre, una versión concreta de Android o un teléfono específico. Tu prueba espera en la cola hasta que uno quede libre.",
+  "pt": "Qualquer celular livre, uma versão específica do Android ou um celular exato. Seu teste espera na fila até um ficar livre."
+ },
+ "Built for CI": {
+  "fr": "Conçu pour l’intégration continue",
+  "de": "Gemacht für CI",
+  "es": "Hecho para CI",
+  "pt": "Feito para CI"
+ },
+ "A command-line tool with clear exit codes and JUnit reports, plus API keys for build servers.": {
+  "fr": "Un outil en ligne de commande avec des codes de sortie clairs et des rapports JUnit, plus des clés d’API pour les serveurs de build.",
+  "de": "Ein Kommandozeilen-Tool mit klaren Exit-Codes und JUnit-Berichten, dazu API-Schlüssel für Build-Server.",
+  "es": "Una herramienta de línea de comandos con códigos de salida claros e informes JUnit, además de claves de API para servidores de compilación.",
+  "pt": "Uma ferramenta de linha de comando com códigos de saída claros e relatórios JUnit, além de chaves de API para servidores de build."
+ },
+ "Pay for testing time only": {
+  "fr": "Payez uniquement le temps de test",
+  "de": "Nur die Testzeit bezahlen",
+  "es": "Paga solo el tiempo de prueba",
+  "pt": "Pague só pelo tempo de teste"
+ },
+ "Usage counts the seconds tests actually ran. A test that could not run, or that a phone dropped, costs nothing.": {
+  "fr": "L’usage compte les secondes pendant lesquelles les tests ont vraiment tourné. Un test qui n’a pas pu tourner, ou qu’un téléphone a abandonné, ne coûte rien.",
+  "de": "Gezählt werden die Sekunden, in denen Tests wirklich liefen. Ein Test, der nicht laufen konnte oder den ein Handy abgebrochen hat, kostet nichts.",
+  "es": "El uso cuenta los segundos que las pruebas se ejecutaron de verdad. Una prueba que no pudo ejecutarse, o que un teléfono abandonó, no cuesta nada.",
+  "pt": "O uso conta os segundos em que os testes realmente rodaram. Um teste que não pôde rodar, ou que um celular abandonou, não custa nada."
+ },
+ "Fair to phone owners": {
+  "fr": "Respectueux des propriétaires",
+  "de": "Fair zu den Handybesitzern",
+  "es": "Justo con los dueños",
+  "pt": "Justo com os donos"
+ },
+ "Tests run on a separate virtual screen and pause when the owner locks their phone. You never see their personal screen.": {
+  "fr": "Les tests tournent sur un écran virtuel séparé et s’arrêtent quand le propriétaire verrouille son téléphone. Vous ne voyez jamais son écran personnel.",
+  "de": "Tests laufen auf einem separaten virtuellen Bildschirm und pausieren, wenn der Besitzer sein Handy sperrt. Seinen persönlichen Bildschirm sehen Sie nie.",
+  "es": "Las pruebas se ejecutan en una pantalla virtual aparte y se pausan cuando el dueño bloquea su teléfono. Nunca ves su pantalla personal.",
+  "pt": "Os testes rodam numa tela virtual separada e pausam quando o dono bloqueia o celular. Você nunca vê a tela pessoal dele."
+ },
+ "Who can test": {
+  "fr": "Qui peut tester",
+  "de": "Wer testen kann",
+  "es": "Quién puede probar",
+  "pt": "Quem pode testar"
+ },
+ "Every developer account is checked by hand before it can run tests. We accept developers with a valid Google Play Console account. Accounts that try to misuse people’s phones are closed and reported.": {
+  "fr": "Chaque compte développeur est vérifié à la main avant de pouvoir lancer des tests. Nous acceptons les développeurs disposant d’un compte Google Play Console valide. Les comptes qui tentent d’abuser des téléphones des gens sont fermés et signalés.",
+  "de": "Jedes Entwicklerkonto wird von Hand geprüft, bevor es Tests starten kann. Wir nehmen Entwickler mit einem gültigen Google-Play-Console-Konto an. Konten, die die Handys anderer missbrauchen wollen, werden geschlossen und gemeldet.",
+  "es": "Cada cuenta de desarrollador se revisa a mano antes de poder ejecutar pruebas. Aceptamos desarrolladores con una cuenta válida de Google Play Console. Las cuentas que intenten hacer mal uso de los teléfonos de otras personas se cierran y se denuncian.",
+  "pt": "Cada conta de desenvolvedor é verificada manualmente antes de poder rodar testes. Aceitamos desenvolvedores com uma conta válida no Google Play Console. Contas que tentarem usar mal o celular das pessoas são encerradas e denunciadas."
+ },
+ "Create a developer account": {
+  "fr": "Créer un compte développeur",
+  "de": "Entwicklerkonto erstellen",
+  "es": "Crear una cuenta de desarrollador",
+  "pt": "Criar uma conta de desenvolvedor"
+ },
+ "For hosts": {
+  "fr": "Pour les hôtes",
+  "de": "Für Gastgeber",
+  "es": "Para anfitriones",
+  "pt": "Para anfitriões"
+ },
+ "Your phone has spare time. Let it earn a little.": {
+  "fr": "Votre téléphone a du temps libre. Faites-le rapporter un peu.",
+  "de": "Ihr Handy hat freie Zeit. Lassen Sie es etwas verdienen.",
+  "es": "Tu teléfono tiene tiempo libre. Deja que gane un poco.",
+  "pt": "Seu celular tem tempo livre. Deixe ele ganhar um pouco."
+ },
+ "Install the AndroTesting app, finish a 5-minute setup, and your phone runs developers’ app tests on a virtual screen while you keep using it as usual. You are paid for the time your phone spends testing.": {
+  "fr": "Installez l’app AndroTesting, terminez une configuration de 5 minutes, et votre téléphone exécute les tests des développeurs sur un écran virtuel pendant que vous continuez à l’utiliser normalement. Vous êtes payé pour le temps que votre téléphone passe à tester.",
+  "de": "Installieren Sie die AndroTesting-App, schließen Sie die 5-minütige Einrichtung ab, und Ihr Handy führt App-Tests von Entwicklern auf einem virtuellen Bildschirm aus, während Sie es ganz normal weiter nutzen. Sie werden für die Zeit bezahlt, in der Ihr Handy testet.",
+  "es": "Instala la app AndroTesting, completa una configuración de 5 minutos y tu teléfono ejecutará pruebas de desarrolladores en una pantalla virtual mientras lo sigues usando como siempre. Se te paga por el tiempo que tu teléfono dedica a las pruebas.",
+  "pt": "Instale o app AndroTesting, conclua uma configuração de 5 minutos e seu celular roda testes de desenvolvedores numa tela virtual enquanto você continua usando normalmente. Você recebe pelo tempo que o celular passa testando."
+ },
+ "Setup bonus, added to your balance the moment you finish the setup. Once per person and once per phone.": {
+  "fr": "Bonus de configuration, ajouté à votre solde dès que vous terminez la configuration. Une fois par personne et une fois par téléphone.",
+  "de": "Startbonus, der Ihrem Guthaben gutgeschrieben wird, sobald Sie die Einrichtung abschließen. Einmal pro Person und einmal pro Handy.",
+  "es": "Bono de configuración, que se suma a tu saldo en cuanto terminas la configuración. Una vez por persona y una vez por teléfono.",
+  "pt": "Bônus de configuração, somado ao seu saldo assim que você termina a configuração. Uma vez por pessoa e uma vez por celular."
+ },
+ "The balance you can cash out from.": {
+  "fr": "Le solde à partir duquel vous pouvez retirer vos gains.",
+  "de": "Ab diesem Guthaben können Sie sich auszahlen lassen.",
+  "es": "El saldo a partir del cual puedes retirar tu dinero.",
+  "pt": "O saldo a partir do qual você pode sacar."
+ },
+ "You earn for every minute your phone spends running tests.": {
+  "fr": "Vous gagnez pour chaque minute où votre téléphone exécute des tests.",
+  "de": "Sie verdienen für jede Minute, in der Ihr Handy Tests ausführt.",
+  "es": "Ganas por cada minuto que tu teléfono pasa ejecutando pruebas.",
+  "pt": "Você ganha por cada minuto que o celular passa rodando testes."
+ },
+ "More time unlocked on Wi-Fi with the app running means more chances to get tests.": {
+  "fr": "Plus votre téléphone est déverrouillé, en Wi-Fi et avec l’app active, plus il a de chances de recevoir des tests.",
+  "de": "Je länger Ihr Handy entsperrt im WLAN ist und die App läuft, desto mehr Chancen auf Tests.",
+  "es": "Cuanto más tiempo esté desbloqueado, con Wi-Fi y la app funcionando, más posibilidades de recibir pruebas.",
+  "pt": "Quanto mais tempo desbloqueado, no Wi-Fi e com o app rodando, mais chances de receber testes."
+ },
+ "Your dashboard shows each day’s testing time, your balance and every payment.": {
+  "fr": "Votre tableau de bord affiche le temps de test de chaque jour, votre solde et chaque paiement.",
+  "de": "Ihr Dashboard zeigt die Testzeit jedes Tages, Ihr Guthaben und jede Zahlung.",
+  "es": "Tu panel muestra el tiempo de prueba de cada día, tu saldo y cada pago.",
+  "pt": "Seu painel mostra o tempo de teste de cada dia, seu saldo e cada pagamento."
+ },
+ "A side income, not a job.": {
+  "fr": "Un complément de revenu, pas un emploi.",
+  "de": "Ein Nebenverdienst, kein Job.",
+  "es": "Un ingreso extra, no un trabajo.",
+  "pt": "Uma renda extra, não um emprego."
+ },
+ "AndroTesting is a way to make a little extra money from a phone you already own. It is not meant to replace a job or any other income. How much you earn depends on how many tests developers send and how often your phone is available, and it changes from week to week. Some weeks there may be little or no testing.": {
+  "fr": "AndroTesting est un moyen de gagner un peu d’argent en plus avec un téléphone que vous avez déjà. Ce n’est pas fait pour remplacer un emploi ni un autre revenu. Ce que vous gagnez dépend du nombre de tests envoyés par les développeurs et de la disponibilité de votre téléphone, et cela change d’une semaine à l’autre. Certaines semaines, il peut y avoir peu de tests, voire aucun.",
+  "de": "AndroTesting ist eine Möglichkeit, mit einem Handy, das Sie ohnehin besitzen, etwas Geld dazuzuverdienen. Es soll keinen Job und kein anderes Einkommen ersetzen. Wie viel Sie verdienen, hängt davon ab, wie viele Tests Entwickler senden und wie oft Ihr Handy verfügbar ist, und ändert sich von Woche zu Woche. In manchen Wochen gibt es vielleicht wenige oder gar keine Tests.",
+  "es": "AndroTesting es una forma de ganar un poco de dinero extra con un teléfono que ya tienes. No está pensado para reemplazar un trabajo ni ningún otro ingreso. Lo que ganes depende de cuántas pruebas envíen los desarrolladores y de cuánto tiempo esté disponible tu teléfono, y cambia de una semana a otra. Algunas semanas puede haber pocas pruebas o ninguna.",
+  "pt": "O AndroTesting é uma forma de ganhar um dinheiro extra com um celular que você já tem. Não foi feito para substituir um emprego nem qualquer outra renda. Quanto você ganha depende de quantos testes os desenvolvedores enviam e de quanto tempo o seu celular fica disponível, e isso muda de semana para semana. Em algumas semanas pode haver poucos testes ou nenhum."
+ },
+ "We do not guarantee any amount, and we do not offer full-time income.": {
+  "fr": "Nous ne garantissons aucun montant, et nous n’offrons pas de revenu à temps plein.",
+  "de": "Wir garantieren keinen Betrag und bieten kein Vollzeiteinkommen.",
+  "es": "No garantizamos ninguna cantidad y no ofrecemos un ingreso de tiempo completo.",
+  "pt": "Não garantimos nenhum valor e não oferecemos renda de tempo integral."
+ },
+ "Getting started": {
+  "fr": "Pour commencer",
+  "de": "So geht’s los",
+  "es": "Cómo empezar",
+  "pt": "Como começar"
+ },
+ "Download the app": {
+  "fr": "Télécharger l’app",
+  "de": "App herunterladen",
+  "es": "Descargar la app",
+  "pt": "Baixar o app"
+ },
+ "Below, straight from this site.": {
+  "fr": "Ci-dessous, directement depuis ce site.",
+  "de": "Weiter unten, direkt von dieser Website.",
+  "es": "Más abajo, directamente desde este sitio.",
+  "pt": "Logo abaixo, direto deste site."
+ },
+ "Accept the terms": {
+  "fr": "Accepter les conditions",
+  "de": "Bedingungen annehmen",
+  "es": "Aceptar los términos",
+  "pt": "Aceitar os termos"
+ },
+ "Read exactly what hosting means first.": {
+  "fr": "Lisez d’abord exactement ce qu’implique le fait d’être hôte.",
+  "de": "Lesen Sie zuerst genau, was Gastgeber sein bedeutet.",
+  "es": "Primero lee exactamente qué significa ser anfitrión.",
+  "pt": "Leia antes exatamente o que significa ser anfitrião."
+ },
+ "Sign in with Google": {
+  "fr": "Se connecter avec Google",
+  "de": "Mit Google anmelden",
+  "es": "Iniciar sesión con Google",
+  "pt": "Entrar com o Google"
+ },
+ "So your earnings stay yours, even on a new phone.": {
+  "fr": "Pour que vos gains restent les vôtres, même sur un nouveau téléphone.",
+  "de": "Damit Ihr Verdienst Ihnen gehört, auch auf einem neuen Handy.",
+  "es": "Así tus ganancias siguen siendo tuyas, incluso en un teléfono nuevo.",
+  "pt": "Assim seus ganhos continuam seus, mesmo num celular novo."
+ },
+ "Turn on Developer options": {
+  "fr": "Activer les options pour les développeurs",
+  "de": "Entwickleroptionen aktivieren",
+  "es": "Activar las opciones de desarrollador",
+  "pt": "Ativar as opções do desenvolvedor"
+ },
+ "The app shows the exact taps for your brand.": {
+  "fr": "L’app indique exactement où toucher selon votre marque.",
+  "de": "Die App zeigt die genauen Schritte für Ihre Marke.",
+  "es": "La app te muestra exactamente qué tocar según tu marca.",
+  "pt": "O app mostra exatamente onde tocar para a sua marca."
+ },
+ "Pair with Wireless debugging": {
+  "fr": "Associer avec le débogage sans fil",
+  "de": "Mit Debugging über WLAN koppeln",
+  "es": "Vincular con la depuración inalámbrica",
+  "pt": "Parear com a depuração por Wi-Fi"
+ },
+ "One 6-digit code, typed into the app’s notification.": {
+  "fr": "Un code à 6 chiffres, saisi dans la notification de l’app.",
+  "de": "Ein 6-stelliger Code, eingegeben in die Benachrichtigung der App.",
+  "es": "Un código de 6 dígitos, escrito en la notificación de la app.",
+  "pt": "Um código de 6 dígitos, digitado na notificação do app."
+ },
+ "Keep it running": {
+  "fr": "Laisser l’app active",
+  "de": "App laufen lassen",
+  "es": "Mantenla en marcha",
+  "pt": "Deixe rodando"
+ },
+ "Allow it in the background, and get your $1.00.": {
+  "fr": "Autorisez-la en arrière-plan, et recevez votre $1.00.",
+  "de": "Erlauben Sie den Hintergrundbetrieb und erhalten Sie Ihre $1.00.",
+  "es": "Permítele funcionar en segundo plano y recibe tu $1.00.",
+  "pt": "Permita que rode em segundo plano e receba seu $1.00."
+ },
+ "AndroTesting for Android": {
+  "fr": "AndroTesting pour Android",
+  "de": "AndroTesting für Android",
+  "es": "AndroTesting para Android",
+  "pt": "AndroTesting para Android"
+ },
+ "Needs Android 11 or newer, Wi-Fi, and a Google account. No computer needed.": {
+  "fr": "Nécessite Android 11 ou plus récent, le Wi-Fi et un compte Google. Aucun ordinateur requis.",
+  "de": "Benötigt Android 11 oder neuer, WLAN und ein Google-Konto. Kein Computer nötig.",
+  "es": "Requiere Android 11 o posterior, Wi-Fi y una cuenta de Google. No hace falta computadora.",
+  "pt": "Requer Android 11 ou mais recente, Wi-Fi e uma conta Google. Não precisa de computador."
+ },
+ "How to install an app from a website": {
+  "fr": "Comment installer une app depuis un site web",
+  "de": "So installieren Sie eine App von einer Website",
+  "es": "Cómo instalar una app desde un sitio web",
+  "pt": "Como instalar um app a partir de um site"
+ },
+ "Tap": {
+  "fr": "Touchez",
+  "de": "Tippen Sie auf",
+  "es": "Toca",
+  "pt": "Toque em"
+ },
+ "and open the file when it finishes.": {
+  "fr": "et ouvrez le fichier une fois téléchargé.",
+  "de": "und öffnen Sie die Datei, wenn der Download fertig ist.",
+  "es": "y abre el archivo cuando termine.",
+  "pt": "e abra o arquivo quando terminar."
+ },
+ "If Android says installing from your browser is blocked, tap": {
+  "fr": "Si Android indique que l’installation depuis votre navigateur est bloquée, touchez",
+  "de": "Wenn Android meldet, dass die Installation aus Ihrem Browser blockiert ist, tippen Sie auf",
+  "es": "Si Android dice que la instalación desde tu navegador está bloqueada, toca",
+  "pt": "Se o Android disser que a instalação pelo navegador está bloqueada, toque em"
+ },
+ "Settings": {
+  "fr": "Paramètres",
+  "de": "Einstellungen",
+  "es": "Ajustes",
+  "pt": "Configurações"
+ },
+ "and turn on": {
+  "fr": "et activez",
+  "de": "und aktivieren Sie",
+  "es": "y activa",
+  "pt": "e ative"
+ },
+ "Allow from this source": {
+  "fr": "Autoriser cette source",
+  "de": "Dieser Quelle vertrauen",
+  "es": "Permitir de esta fuente",
+  "pt": "Permitir desta fonte"
+ },
+ "Go back and tap": {
+  "fr": "Revenez en arrière et touchez",
+  "de": "Gehen Sie zurück und tippen Sie auf",
+  "es": "Vuelve atrás y toca",
+  "pt": "Volte e toque em"
+ },
+ "Install": {
+  "fr": "Installer",
+  "de": "Installieren",
+  "es": "Instalar",
+  "pt": "Instalar"
+ },
+ ", then": {
+  "fr": ", puis",
+  "de": ", dann auf",
+  "es": " y después",
+  "pt": " e depois em"
+ },
+ "Open": {
+  "fr": "Ouvrir",
+  "de": "Öffnen",
+  "es": "Abrir",
+  "pt": "Abrir"
+ },
+ "Safety and privacy": {
+  "fr": "Sécurité et confidentialité",
+  "de": "Sicherheit und Datenschutz",
+  "es": "Seguridad y privacidad",
+  "pt": "Segurança e privacidade"
+ },
+ "Your phone stays yours.": {
+  "fr": "Votre téléphone reste le vôtre.",
+  "de": "Ihr Handy bleibt Ihres.",
+  "es": "Tu teléfono sigue siendo tuyo.",
+  "pt": "Seu celular continua sendo seu."
+ },
+ "Hosting is built so that tests stay out of your way, and you stay in charge.": {
+  "fr": "Tout est conçu pour que les tests ne vous dérangent pas, et que vous gardiez le contrôle.",
+  "de": "Alles ist so gebaut, dass Tests Sie nicht stören und Sie die Kontrolle behalten.",
+  "es": "Todo está pensado para que las pruebas no te molesten y tú tengas el control.",
+  "pt": "Tudo foi feito para que os testes não atrapalhem e você continue no controle."
+ },
+ "Checked developers": {
+  "fr": "Des développeurs vérifiés",
+  "de": "Geprüfte Entwickler",
+  "es": "Desarrolladores verificados",
+  "pt": "Desenvolvedores verificados"
+ },
+ "Every developer is approved by hand, with a valid Google Play Console account. Anyone who tries something harmful is removed and reported.": {
+  "fr": "Chaque développeur est approuvé à la main, avec un compte Google Play Console valide. Quiconque tente quelque chose de nuisible est exclu et signalé.",
+  "de": "Jeder Entwickler wird von Hand freigegeben und braucht ein gültiges Google-Play-Console-Konto. Wer versucht, Schaden anzurichten, wird entfernt und gemeldet.",
+  "es": "Cada desarrollador se aprueba a mano y debe tener una cuenta válida de Google Play Console. Quien intente algo dañino es expulsado y denunciado.",
+  "pt": "Cada desenvolvedor é aprovado manualmente e precisa ter uma conta válida no Google Play Console. Quem tentar algo prejudicial é removido e denunciado."
+ },
+ "A separate, virtual screen": {
+  "fr": "Un écran virtuel séparé",
+  "de": "Ein separater, virtueller Bildschirm",
+  "es": "Una pantalla virtual aparte",
+  "pt": "Uma tela virtual separada"
+ },
+ "Tests run on a screen of their own. They don’t open on your screen, and developers only see pictures of that virtual screen.": {
+  "fr": "Les tests tournent sur leur propre écran. Ils ne s’ouvrent pas sur le vôtre, et les développeurs ne voient que des images de cet écran virtuel.",
+  "de": "Tests laufen auf einem eigenen Bildschirm. Sie öffnen sich nicht auf Ihrem Bildschirm, und Entwickler sehen nur Bilder dieses virtuellen Bildschirms.",
+  "es": "Las pruebas se ejecutan en su propia pantalla. No se abren en la tuya, y los desarrolladores solo ven imágenes de esa pantalla virtual.",
+  "pt": "Os testes rodam numa tela própria. Eles não abrem na sua tela, e os desenvolvedores só veem imagens dessa tela virtual."
+ },
+ "Pauses when you lock": {
+  "fr": "Pause dès que vous verrouillez",
+  "de": "Pause beim Sperren",
+  "es": "Se pausa al bloquear",
+  "pt": "Pausa quando você bloqueia"
+ },
+ "Testing only happens while your phone is unlocked and awake, and stops when you lock it.": {
+  "fr": "Les tests n’ont lieu que lorsque votre téléphone est déverrouillé et allumé, et s’arrêtent quand vous le verrouillez.",
+  "de": "Getestet wird nur, solange Ihr Handy entsperrt und aktiv ist, und es stoppt, sobald Sie es sperren.",
+  "es": "Las pruebas solo ocurren mientras tu teléfono está desbloqueado y activo, y se detienen cuando lo bloqueas.",
+  "pt": "Os testes só acontecem enquanto o celular está desbloqueado e ativo, e param quando você bloqueia."
+ },
+ "Remove anything, any time": {
+  "fr": "Supprimez tout, à tout moment",
+  "de": "Alles jederzeit entfernen",
+  "es": "Quita lo que quieras, cuando quieras",
+  "pt": "Remova o que quiser, quando quiser"
+ },
+ "A developer’s app can stay for at most 30 days. Remove it from your dashboard whenever you want. Your choice always wins.": {
+  "fr": "L’app d’un développeur peut rester au maximum 30 jours. Supprimez-la depuis votre tableau de bord quand vous voulez. Votre choix l’emporte toujours.",
+  "de": "Die App eines Entwicklers darf höchstens 30 Tage bleiben. Entfernen Sie sie jederzeit in Ihrem Dashboard. Ihre Entscheidung gilt immer.",
+  "es": "La app de un desarrollador puede quedarse como máximo 30 días. Quítala desde tu panel cuando quieras. Tu decisión siempre manda.",
+  "pt": "O app de um desenvolvedor pode ficar no máximo 30 dias. Remova pelo seu painel quando quiser. A sua escolha sempre vale."
+ },
+ "Leave whenever you like": {
+  "fr": "Partez quand vous voulez",
+  "de": "Jederzeit aufhören",
+  "es": "Déjalo cuando quieras",
+  "pt": "Saia quando quiser"
+ },
+ "No contract. Uninstall AndroTesting at any time and it stops.": {
+  "fr": "Aucun contrat. Désinstallez AndroTesting à tout moment et tout s’arrête.",
+  "de": "Kein Vertrag. Deinstallieren Sie AndroTesting jederzeit, und alles endet.",
+  "es": "Sin contrato. Desinstala AndroTesting en cualquier momento y se detiene.",
+  "pt": "Sem contrato. Desinstale o AndroTesting a qualquer momento e tudo para."
+ },
+ "No password shared": {
+  "fr": "Aucun mot de passe partagé",
+  "de": "Kein Passwort geteilt",
+  "es": "Sin compartir contraseñas",
+  "pt": "Nenhuma senha compartilhada"
+ },
+ "You sign in with Google’s own screen. We receive your name and email address, never your password.": {
+  "fr": "Vous vous connectez sur l’écran de Google lui-même. Nous recevons votre nom et votre adresse e-mail, jamais votre mot de passe.",
+  "de": "Sie melden sich über den Bildschirm von Google selbst an. Wir erhalten Ihren Namen und Ihre E-Mail-Adresse, nie Ihr Passwort.",
+  "es": "Inicias sesión en la propia pantalla de Google. Recibimos tu nombre y tu correo electrónico, nunca tu contraseña.",
+  "pt": "Você entra pela própria tela do Google. Recebemos seu nome e seu e-mail, nunca sua senha."
+ },
+ "Every permission we ask for, and why": {
+  "fr": "Chaque autorisation demandée, et pourquoi",
+  "de": "Jede Berechtigung, die wir anfragen, und warum",
+  "es": "Cada permiso que pedimos, y por qué",
+  "pt": "Cada permissão que pedimos, e por quê"
+ },
+ "Wireless debugging (pairing)": {
+  "fr": "Débogage sans fil (association)",
+  "de": "Debugging über WLAN (Kopplung)",
+  "es": "Depuración inalámbrica (vinculación)",
+  "pt": "Depuração por Wi-Fi (pareamento)"
+ },
+ "Lets the app’s helper install the app being tested, run it on the virtual screen and remove it afterwards. It uses your own phone only, on your Wi-Fi.": {
+  "fr": "Permet à l’assistant de l’app d’installer l’app testée, de la lancer sur l’écran virtuel puis de la supprimer. Il n’utilise que votre propre téléphone, sur votre Wi-Fi.",
+  "de": "Damit kann der Helfer der App die zu testende App installieren, auf dem virtuellen Bildschirm starten und danach entfernen. Er nutzt nur Ihr eigenes Handy, in Ihrem WLAN.",
+  "es": "Permite que el ayudante de la app instale la app que se prueba, la ejecute en la pantalla virtual y la quite después. Solo usa tu propio teléfono, en tu Wi-Fi.",
+  "pt": "Permite que o assistente do app instale o app em teste, rode ele na tela virtual e remova depois. Usa só o seu próprio celular, no seu Wi-Fi."
+ },
+ "Notifications": {
+  "fr": "Notifications",
+  "de": "Benachrichtigungen",
+  "es": "Notificaciones",
+  "pt": "Notificações"
+ },
+ "Shows when a test is running, lets you type the pairing code during setup, and reminds you if the phone needs you after a restart.": {
+  "fr": "Indique quand un test est en cours, vous permet de saisir le code d’association pendant la configuration, et vous prévient si le téléphone a besoin de vous après un redémarrage.",
+  "de": "Zeigt an, wenn ein Test läuft, lässt Sie bei der Einrichtung den Kopplungscode eingeben und erinnert Sie, falls das Handy nach einem Neustart Sie braucht.",
+  "es": "Muestra cuándo hay una prueba en curso, te permite escribir el código de vinculación durante la configuración y te avisa si el teléfono te necesita después de reiniciarse.",
+  "pt": "Mostra quando um teste está rodando, permite digitar o código de pareamento na configuração e avisa se o celular precisar de você depois de reiniciar."
+ },
+ "Run in the background (battery)": {
+  "fr": "Fonctionner en arrière-plan (batterie)",
+  "de": "Im Hintergrund laufen (Akku)",
+  "es": "Funcionar en segundo plano (batería)",
+  "pt": "Rodar em segundo plano (bateria)"
+ },
+ "Stops Android from closing the app to save battery, so you don’t miss tests. Testing still only happens while the phone is awake.": {
+  "fr": "Empêche Android de fermer l’app pour économiser la batterie, pour ne pas manquer de tests. Les tests n’ont toujours lieu que lorsque le téléphone est allumé.",
+  "de": "Verhindert, dass Android die App zum Akkusparen schließt, damit Sie keine Tests verpassen. Getestet wird trotzdem nur, solange das Handy aktiv ist.",
+  "es": "Evita que Android cierre la app para ahorrar batería, así no te pierdes pruebas. Las pruebas siguen ocurriendo solo mientras el teléfono está activo.",
+  "pt": "Impede que o Android feche o app para economizar bateria, para você não perder testes. Os testes continuam só acontecendo com o celular ativo."
+ },
+ "Start after a restart": {
+  "fr": "Démarrer après un redémarrage",
+  "de": "Nach einem Neustart starten",
+  "es": "Iniciar tras reiniciar",
+  "pt": "Iniciar depois de reiniciar"
+ },
+ "Brings the app back after you switch the phone off and on, so you keep earning without opening it.": {
+  "fr": "Relance l’app après que vous avez éteint puis rallumé le téléphone, pour continuer à gagner sans l’ouvrir.",
+  "de": "Startet die App wieder, nachdem Sie das Handy aus- und eingeschaltet haben, damit Sie weiter verdienen, ohne sie zu öffnen.",
+  "es": "Vuelve a abrir la app después de apagar y encender el teléfono, para que sigas ganando sin abrirla.",
+  "pt": "Traz o app de volta depois que você desliga e liga o celular, para continuar ganhando sem abrir."
+ },
+ "Autostart (some brands)": {
+  "fr": "Démarrage automatique (certaines marques)",
+  "de": "Autostart (manche Marken)",
+  "es": "Inicio automático (algunas marcas)",
+  "pt": "Inicialização automática (algumas marcas)"
+ },
+ "On phones such as Xiaomi, Tecno, Infinix, Oppo and Vivo, keeps the brand’s battery saver from stopping the app.": {
+  "fr": "Sur les téléphones comme Xiaomi, Tecno, Infinix, Oppo et Vivo, empêche l’économiseur de batterie de la marque d’arrêter l’app.",
+  "de": "Auf Handys wie Xiaomi, Tecno, Infinix, Oppo und Vivo verhindert es, dass der Energiesparmodus der Marke die App beendet.",
+  "es": "En teléfonos como Xiaomi, Tecno, Infinix, Oppo y Vivo, evita que el ahorro de batería de la marca detenga la app.",
+  "pt": "Em celulares como Xiaomi, Tecno, Infinix, Oppo e Vivo, impede que a economia de bateria da marca feche o app."
+ },
+ "Internet and Wi-Fi state": {
+  "fr": "Internet et état du Wi-Fi",
+  "de": "Internet und WLAN-Status",
+  "es": "Internet y estado del Wi-Fi",
+  "pt": "Internet e estado do Wi-Fi"
+ },
+ "Talks to our server to get tests and send results, and notices when you are back on Wi-Fi to reconnect.": {
+  "fr": "Communique avec notre serveur pour recevoir les tests et envoyer les résultats, et détecte votre retour sur le Wi-Fi pour se reconnecter.",
+  "de": "Spricht mit unserem Server, um Tests zu holen und Ergebnisse zu senden, und merkt, wenn Sie wieder im WLAN sind, um sich neu zu verbinden.",
+  "es": "Se comunica con nuestro servidor para recibir pruebas y enviar resultados, y detecta cuando vuelves al Wi-Fi para reconectarse.",
+  "pt": "Conversa com nosso servidor para receber testes e enviar resultados, e percebe quando você volta ao Wi-Fi para reconectar."
+ },
+ "Turn Wireless debugging back on": {
+  "fr": "Réactiver le débogage sans fil",
+  "de": "Debugging über WLAN wieder einschalten",
+  "es": "Volver a activar la depuración inalámbrica",
+  "pt": "Reativar a depuração por Wi-Fi"
+ },
+ "Granted by the helper after pairing, so the app can switch it on again after a restart, on Wi-Fi networks you have already allowed.": {
+  "fr": "Accordée par l’assistant après l’association, pour que l’app puisse le réactiver après un redémarrage, sur les réseaux Wi-Fi que vous avez déjà autorisés.",
+  "de": "Wird nach der Kopplung vom Helfer erteilt, damit die App es nach einem Neustart wieder einschalten kann, in WLANs, die Sie bereits erlaubt haben.",
+  "es": "La concede el ayudante tras la vinculación, para que la app pueda volver a activarla después de reiniciar, en redes Wi-Fi que ya permitiste.",
+  "pt": "Concedida pelo assistente após o pareamento, para que o app possa reativá-la depois de reiniciar, em redes Wi-Fi que você já permitiu."
+ },
+ "Your Google account": {
+  "fr": "Votre compte Google",
+  "de": "Ihr Google-Konto",
+  "es": "Tu cuenta de Google",
+  "pt": "Sua conta Google"
+ },
+ "Your name and email address, so your earnings belong to you.": {
+  "fr": "Votre nom et votre adresse e-mail, pour que vos gains vous appartiennent.",
+  "de": "Ihr Name und Ihre E-Mail-Adresse, damit Ihr Verdienst Ihnen gehört.",
+  "es": "Tu nombre y tu correo electrónico, para que tus ganancias te pertenezcan.",
+  "pt": "Seu nome e seu e-mail, para que seus ganhos pertençam a você."
+ },
+ "What we receive from your phone: its model and Android version, and the results and pictures of tests on the virtual screen. The app does not read your messages, photos, contacts or files.": {
+  "fr": "Ce que nous recevons de votre téléphone : son modèle et sa version d’Android, ainsi que les résultats et les images des tests sur l’écran virtuel. L’app ne lit pas vos messages, photos, contacts ni fichiers.",
+  "de": "Was wir von Ihrem Handy erhalten: Modell und Android-Version sowie die Ergebnisse und Bilder der Tests auf dem virtuellen Bildschirm. Die App liest keine Nachrichten, Fotos, Kontakte oder Dateien.",
+  "es": "Lo que recibimos de tu teléfono: su modelo y versión de Android, y los resultados e imágenes de las pruebas en la pantalla virtual. La app no lee tus mensajes, fotos, contactos ni archivos.",
+  "pt": "O que recebemos do seu celular: o modelo e a versão do Android, e os resultados e imagens dos testes na tela virtual. O app não lê suas mensagens, fotos, contatos nem arquivos."
+ },
+ "How much can I earn as a host?": {
+  "fr": "Combien puis-je gagner en tant qu’hôte ?",
+  "de": "Wie viel kann ich als Gastgeber verdienen?",
+  "es": "¿Cuánto puedo ganar como anfitrión?",
+  "pt": "Quanto posso ganhar como anfitrião?"
+ },
+ "It depends on how many tests developers send and how often your phone is unlocked, awake and on Wi-Fi with the app running. It is a little extra money on the side, it varies, and we can’t promise any amount. You start with the $1.00 setup bonus, and you can cash out from $5.00.": {
+  "fr": "Cela dépend du nombre de tests envoyés par les développeurs et de la fréquence à laquelle votre téléphone est déverrouillé, allumé et en Wi-Fi avec l’app active. C’est un petit complément, il varie, et nous ne pouvons promettre aucun montant. Vous commencez avec le bonus de configuration de $1.00, et vous pouvez retirer vos gains à partir de $5.00.",
+  "de": "Das hängt davon ab, wie viele Tests Entwickler senden und wie oft Ihr Handy entsperrt, aktiv und im WLAN ist, während die App läuft. Es ist ein kleiner Nebenverdienst, er schwankt, und wir können keinen Betrag versprechen. Sie starten mit dem Startbonus von $1.00 und können sich ab $5.00 auszahlen lassen.",
+  "es": "Depende de cuántas pruebas envíen los desarrolladores y de cuánto tiempo esté tu teléfono desbloqueado, activo y con Wi-Fi con la app funcionando. Es un dinero extra, varía, y no podemos prometer ninguna cantidad. Empiezas con el bono de configuración de $1.00 y puedes retirar a partir de $5.00.",
+  "pt": "Depende de quantos testes os desenvolvedores enviam e de quanto tempo o seu celular fica desbloqueado, ativo e no Wi-Fi com o app rodando. É uma renda extra, ela varia, e não podemos prometer nenhum valor. Você começa com o bônus de configuração de $1.00 e pode sacar a partir de $5.00."
+ },
+ "Will tests slow down or use my phone while I’m using it?": {
+  "fr": "Les tests vont-ils ralentir ou utiliser mon téléphone pendant que je m’en sers ?",
+  "de": "Bremsen Tests mein Handy aus oder benutzen es, während ich es verwende?",
+  "es": "¿Las pruebas harán más lento o usarán mi teléfono mientras lo uso?",
+  "pt": "Os testes vão deixar meu celular lento ou usá-lo enquanto eu estiver usando?"
+ },
+ "Tests run on a virtual screen, so you can keep using your phone. They use some battery, storage and internet data, like any app would. Testing stops when you lock the phone.": {
+  "fr": "Les tests tournent sur un écran virtuel, vous pouvez donc continuer à utiliser votre téléphone. Ils consomment un peu de batterie, de stockage et de données internet, comme n’importe quelle app. Les tests s’arrêtent quand vous verrouillez le téléphone.",
+  "de": "Tests laufen auf einem virtuellen Bildschirm, Sie können Ihr Handy also weiter benutzen. Sie verbrauchen etwas Akku, Speicher und Datenvolumen, wie jede andere App. Getestet wird nicht mehr, sobald Sie das Handy sperren.",
+  "es": "Las pruebas se ejecutan en una pantalla virtual, así que puedes seguir usando tu teléfono. Usan algo de batería, almacenamiento y datos de internet, como cualquier app. Las pruebas se detienen cuando bloqueas el teléfono.",
+  "pt": "Os testes rodam numa tela virtual, então você pode continuar usando o celular. Eles usam um pouco de bateria, armazenamento e dados de internet, como qualquer app. Os testes param quando você bloqueia o celular."
+ },
+ "Can a developer see my screen or my files?": {
+  "fr": "Un développeur peut-il voir mon écran ou mes fichiers ?",
+  "de": "Kann ein Entwickler meinen Bildschirm oder meine Dateien sehen?",
+  "es": "¿Puede un desarrollador ver mi pantalla o mis archivos?",
+  "pt": "Um desenvolvedor pode ver minha tela ou meus arquivos?"
+ },
+ "No. Developers only get the results and pictures of the virtual test screen. Your own screen, messages, photos and files are never sent.": {
+  "fr": "Non. Les développeurs ne reçoivent que les résultats et les images de l’écran virtuel de test. Votre propre écran, vos messages, photos et fichiers ne sont jamais envoyés.",
+  "de": "Nein. Entwickler erhalten nur die Ergebnisse und Bilder des virtuellen Testbildschirms. Ihr eigener Bildschirm, Ihre Nachrichten, Fotos und Dateien werden nie gesendet.",
+  "es": "No. Los desarrolladores solo reciben los resultados e imágenes de la pantalla virtual de prueba. Tu propia pantalla, tus mensajes, fotos y archivos nunca se envían.",
+  "pt": "Não. Os desenvolvedores só recebem os resultados e imagens da tela virtual de teste. Sua própria tela, mensagens, fotos e arquivos nunca são enviados."
+ },
+ "What if I don’t want an app on my phone?": {
+  "fr": "Et si je ne veux pas d’une app sur mon téléphone ?",
+  "de": "Was, wenn ich eine App nicht auf meinem Handy haben will?",
+  "es": "¿Y si no quiero una app en mi teléfono?",
+  "pt": "E se eu não quiser um app no meu celular?"
+ },
+ "Remove it from your dashboard, or like any other app. Developers’ apps can stay at most 30 days, and your choice always wins.": {
+  "fr": "Supprimez-la depuis votre tableau de bord, ou comme n’importe quelle autre app. Les apps des développeurs peuvent rester au maximum 30 jours, et votre choix l’emporte toujours.",
+  "de": "Entfernen Sie sie in Ihrem Dashboard oder wie jede andere App. Apps von Entwicklern dürfen höchstens 30 Tage bleiben, und Ihre Entscheidung gilt immer.",
+  "es": "Quítala desde tu panel, o como cualquier otra app. Las apps de los desarrolladores pueden quedarse como máximo 30 días, y tu decisión siempre manda.",
+  "pt": "Remova pelo seu painel, ou como qualquer outro app. Os apps dos desenvolvedores podem ficar no máximo 30 dias, e a sua escolha sempre vale."
+ },
+ "Which phones can host?": {
+  "fr": "Quels téléphones peuvent être hôtes ?",
+  "de": "Welche Handys können Gastgeber sein?",
+  "es": "¿Qué teléfonos pueden ser anfitriones?",
+  "pt": "Quais celulares podem ser anfitriões?"
+ },
+ "Android 11 or newer, with Wi-Fi and a Google account. Emulators can’t host.": {
+  "fr": "Android 11 ou plus récent, avec le Wi-Fi et un compte Google. Les émulateurs ne peuvent pas être hôtes.",
+  "de": "Android 11 oder neuer, mit WLAN und einem Google-Konto. Emulatoren können keine Gastgeber sein.",
+  "es": "Android 11 o posterior, con Wi-Fi y una cuenta de Google. Los emuladores no pueden ser anfitriones.",
+  "pt": "Android 11 ou mais recente, com Wi-Fi e uma conta Google. Emuladores não podem ser anfitriões."
+ },
+ "Which apps can developers test from Google Play?": {
+  "fr": "Quelles apps les développeurs peuvent-ils tester depuis Google Play ?",
+  "de": "Welche Apps können Entwickler von Google Play testen?",
+  "es": "¿Qué apps de Google Play pueden probar los desarrolladores?",
+  "pt": "Quais apps do Google Play os desenvolvedores podem testar?"
+ },
+ "Free apps that are available to the test phones on Google Play. Paste the link or the package name; the phone installs it from Google Play and removes it afterwards, unless you ask it to stay.": {
+  "fr": "Les apps gratuites disponibles pour les téléphones de test sur Google Play. Collez le lien ou le nom du paquet ; le téléphone l’installe depuis Google Play et la supprime ensuite, sauf si vous demandez qu’elle reste.",
+  "de": "Kostenlose Apps, die für die Testhandys auf Google Play verfügbar sind. Fügen Sie den Link oder den Paketnamen ein; das Handy installiert die App von Google Play und entfernt sie danach, außer Sie möchten, dass sie bleibt.",
+  "es": "Apps gratuitas disponibles para los teléfonos de prueba en Google Play. Pega el enlace o el nombre del paquete; el teléfono la instala desde Google Play y la quita después, salvo que pidas que se quede.",
+  "pt": "Apps gratuitos disponíveis para os celulares de teste no Google Play. Cole o link ou o nome do pacote; o celular instala pelo Google Play e remove depois, a não ser que você peça para ficar."
+ },
+ "Who can sign up as a developer?": {
+  "fr": "Qui peut s’inscrire en tant que développeur ?",
+  "de": "Wer kann sich als Entwickler registrieren?",
+  "es": "¿Quién puede registrarse como desarrollador?",
+  "pt": "Quem pode se cadastrar como desenvolvedor?"
+ },
+ "Anyone can create an account, and you can look around and make API keys straight away. Running tests opens once we have checked your account, including a valid Google Play Console account.": {
+  "fr": "Tout le monde peut créer un compte, explorer et créer des clés d’API tout de suite. Le lancement de tests s’ouvre une fois votre compte vérifié, y compris un compte Google Play Console valide.",
+  "de": "Jeder kann ein Konto erstellen, sich umsehen und sofort API-Schlüssel anlegen. Tests starten können Sie, sobald wir Ihr Konto geprüft haben, einschließlich eines gültigen Google-Play-Console-Kontos.",
+  "es": "Cualquiera puede crear una cuenta, explorar y crear claves de API enseguida. Las pruebas se habilitan cuando hayamos revisado tu cuenta, incluida una cuenta válida de Google Play Console.",
+  "pt": "Qualquer pessoa pode criar uma conta, explorar e criar chaves de API na hora. Rodar testes é liberado depois que verificarmos sua conta, incluindo uma conta válida no Google Play Console."
+ },
+ "Build apps?": {
+  "fr": "Vous créez des apps ?",
+  "de": "Sie entwickeln Apps?",
+  "es": "¿Creas apps?",
+  "pt": "Você cria apps?"
+ },
+ "Test them on real Android phones.": {
+  "fr": "Testez-les sur de vrais téléphones Android.",
+  "de": "Testen Sie sie auf echten Android-Handys.",
+  "es": "Pruébalas en teléfonos Android reales.",
+  "pt": "Teste em celulares Android reais."
+ },
+ "Have an Android phone?": {
+  "fr": "Vous avez un téléphone Android ?",
+  "de": "Sie haben ein Android-Handy?",
+  "es": "¿Tienes un teléfono Android?",
+  "pt": "Tem um celular Android?"
+ },
+ "Earn a little on the side, starting with $1.00.": {
+  "fr": "Gagnez un petit complément, en commençant par $1.00.",
+  "de": "Verdienen Sie sich etwas dazu, beginnend mit $1.00.",
+  "es": "Gana un dinero extra, empezando con $1.00.",
+  "pt": "Ganhe uma renda extra, começando com $1.00."
+ },
+ "Download the host app": {
+  "fr": "Télécharger l’app hôte",
+  "de": "Gastgeber-App herunterladen",
+  "es": "Descargar la app de anfitrión",
+  "pt": "Baixar o app de anfitrião"
+ },
+ "Language": {
+  "fr": "Langue",
+  "de": "Sprache",
+  "es": "Idioma",
+  "pt": "Idioma"
+ },
+ "Footer": {
+  "fr": "Pied de page",
+  "de": "Fußzeile",
+  "es": "Pie de página",
+  "pt": "Rodapé"
+ },
+ "Permissions": {
+  "fr": "Autorisations",
+  "de": "Berechtigungen",
+  "es": "Permisos",
+  "pt": "Permissões"
+ },
+ "Android app testing on real phones · AndroTesting": {
+  "fr": "Tests d’apps Android sur de vrais téléphones · AndroTesting",
+  "de": "Android-Apps auf echten Handys testen · AndroTesting",
+  "es": "Pruebas de apps Android en teléfonos reales · AndroTesting",
+  "pt": "Testes de apps Android em celulares reais · AndroTesting"
+ },
+ "Run automated tests of your Android app on real phones around the world, from the web, the command line or CI. Or earn a little on the side by hosting tests.": {
+  "fr": "Lancez des tests automatisés de votre app Android sur de vrais téléphones partout dans le monde, depuis le web, la ligne de commande ou votre CI. Ou gagnez un petit complément en hébergeant des tests.",
+  "de": "Führen Sie automatisierte Tests Ihrer Android-App auf echten Handys in aller Welt aus, im Web, über die Kommandozeile oder in Ihrer CI. Oder verdienen Sie sich als Gastgeber etwas dazu.",
+  "es": "Ejecuta pruebas automatizadas de tu app Android en teléfonos reales de todo el mundo, desde la web, la línea de comandos o tu CI. O gana un dinero extra como anfitrión de pruebas.",
+  "pt": "Rode testes automatizados do seu app Android em celulares reais pelo mundo todo, pela web, pela linha de comando ou pelo seu CI. Ou ganhe uma renda extra hospedando testes."
+ }
+}

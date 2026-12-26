@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AndroTesting Host</string>
+    <string name="notif_channel_name">Host status</string>
+    <string name="notif_reconnect_title">Reconnect AndroTesting</string>
+    <string name="notif_reconnect_text">Android will ask to allow wireless debugging on this network. Tap the notification, then Allow (tick \u201cAlways allow\u201d).</string>
+
+    <!-- What the phone is doing: the notification and the dashboard -->
+    <string name="status_not_joined">Finish the setup to start getting tests.</string>
+    <string name="status_no_shell">Wireless debugging is off or not connected. Turn it on, and stay on Wi-Fi.</string>
+    <string name="status_paused">Paused while this phone is locked. Resumes when you unlock it.</string>
+    <string name="status_offline">Can\u2019t reach the server. Trying again.</string>
+    <string name="status_rejected">The server doesn\u2019t recognise this phone. Sign in again.</string>
+    <string name="status_waiting_approval">We\u2019re checking your account. Tests start once it is approved.</string>
+    <string name="status_ready">Ready. Waiting for a test.</string>
+    <string name="status_testing">Running a test in the background.</string>
+    <string name="pill_ready">Online</string>
+    <string name="pill_testing">Testing now</string>
+    <string name="pill_waiting_approval">In review</string>
+    <string name="pill_paused">Paused</string>
+    <string name="pill_offline">Offline</string>
+    <string name="pill_attention">Needs attention</string>
+    <string name="pill_not_connected">Not connected</string>
+    <string name="fix">Fix it</string>
+
+    <!-- Dashboard -->
+    <string name="dash_title">Your phone</string>
+    <string name="dash_no_payments_text">Your earnings add up here. Cash out from %1$s.</string>
+    <string name="dash_this_month">This month</string>
+    <string name="dash_last_month">Last month</string>
+    <string name="dash_all_time">All time</string>
+    <string name="dash_tests">%1$d tests</string>
+    <string name="dash_testing_time">Testing time</string>
+    <string name="dash_chart_title">Last 30 days</string>
+    <string name="dash_chart_total">%1$s of testing</string>
+    <string name="dash_chart_empty">No tests yet. Keep the app open in the background and your phone on Wi\u2011Fi.</string>
+    <string name="dash_payments">Payments</string>
+    <string name="dash_payment_for">For %1$s</string>
+    <string name="dash_offline_data">Couldn\u2019t load your numbers. Pull down to try again.</string>
+    <string name="dash_how_title">How you earn</string>
+    <string name="dash_how_text">Developers run tests of their apps on a hidden screen of your phone while it is unlocked. You can keep using it normally. You are paid for the time your phone spends testing, and payments are sent by hand for now.</string>
+    <string name="dash_settings">Settings</string>
+    <string name="dash_setup">Setup</string>
+    <string name="dash_setup_ok">All steps done</string>
+    <string name="dash_setup_open">Not finished. Tap to continue</string>
+    <string name="dash_account">Google account</string>
+    <string name="dash_advanced">Advanced</string>
+    <string name="dash_debug_display">Hidden screen test</string>
+    <string name="minutes_short">%1$s min</string>
+    <string name="hours_short">%1$s h %2$s min</string>
+    <string name="under_a_minute">&lt; 1 min</string>
+
+    <!-- Kept apps -->
+    <string name="kept_title">Developers\' apps on this phone</string>
+    <string name="kept_until">Until %1$s</string>
+    <string name="kept_remove">Remove</string>
+    <string name="kept_remove_title">Remove %1$s?</string>
+    <string name="kept_remove_text">It is uninstalled now, with its data. The developer\'s tests of it end.</string>
+    <string name="kept_remove_failed">Could not remove it. Check that the helper app is running, then try again.</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Setup -->
+    <string name="setup_title">Set up your phone</string>
+    <string name="setup_subtitle">A few one-time steps, about 5 minutes. Nothing here needs a computer.</string>
+    <string name="setup_progress">%1$d of %2$d done</string>
+    <string name="setup_done_title">You\u2019re all set</string>
+    <string name="setup_done_text">Your phone is ready to take tests. Keep it on Wi\u2011Fi; tests run while it is unlocked.</string>
+    <string name="setup_go_dashboard">Go to my dashboard</string>
+    <string name="setup_back">Back to dashboard</string>
+    <string name="setup_unsupported">This phone runs Android %1$s. Hosting needs Android 11 or newer.</string>
+    <string name="setup_waiting">Waiting for this step\u2026 It ticks itself when done.</string>
+    <string name="setup_open_failed">Couldn\u2019t open that screen on this phone. Open it from the Settings app.</string>
+
+    <string name="step_notifications">Allow notifications</string>
+    <string name="step_notifications_why">So you can see when a test runs, and get a reminder if the phone needs you after a restart.</string>
+    <string name="step_notifications_button">Allow notifications</string>
+
+    <string name="step_developer">Turn on Developer options</string>
+    <string name="step_developer_why">A hidden part of Settings that lets the next steps work. Turning it on doesn\u2019t change anything on its own.</string>
+    <string name="step_developer_button">Open About phone</string>
+
+    <string name="step_wireless">Turn on Wireless debugging</string>
+    <string name="step_wireless_why">This lets the helper app start, using your own phone. Your phone must be on Wi\u2011Fi.</string>
+    <string name="step_wireless_1">Open Developer options.</string>
+    <string name="step_wireless_2">Scroll down to Wireless debugging and turn it on.</string>
+    <string name="step_wireless_3">Tap Allow (tick \u201cAlways allow on this network\u201d if offered).</string>
+    <string name="step_wireless_4">Come back to this app.</string>
+    <string name="step_wireless_button">Open Developer options</string>
+
+    <string name="step_battery">Keep the app running</string>
+    <string name="step_battery_why">Without this, Android may stop the app to save battery, and you\u2019d miss tests. Testing only runs when the phone is awake.</string>
+    <string name="step_battery_button">Allow</string>
+
+    <string name="step_autostart">Allow autostart (some brands)</string>
+    <string name="step_autostart_why">Xiaomi, Tecno, Infinix, itel, Oppo, Vivo and others stop apps in the background. On the app\u2019s page, turn on Autostart or set Battery to Unrestricted, if your phone has it.</string>
+    <string name="step_autostart_button">Open app settings</string>
+    <string name="step_autostart_done">Done, or my phone has no such setting</string>
+
+    <string name="step_signin">Sign in with Google</string>
+    <string name="step_signin_why">So your earnings belong to you, even if you change or reset your phone. We never see your password.</string>
+    <string name="signin_button">Continue with Google</string>
+    <string name="signin_closed">Sign-in was not finished. Try again when you\u2019re ready.</string>
+    <string name="signin_no_account">No Google account could be used on this phone. Add one in Settings, then try again.</string>
+    <string name="signin_no_google">Signing in needs Google Play services, which this phone doesn\u2019t have or needs to update.</string>
+    <string name="signin_failed">Google sign-in didn\u2019t work. Try again in a minute.</string>
+    <string name="signin_offline">Can\u2019t reach the server. Check your connection and try again.</string>
+
+    <string name="step_pair">Pair AndroTesting with this phone</string>
+    <string name="step_pair_why">A one-time 6-digit code links AndroTesting to Wireless debugging. That lets it install and run the apps being tested on a hidden screen. Everything stays on this phone.</string>
+    <string name="step_pair_1">Tap Start pairing below. Settings opens.</string>
+    <string name="step_pair_2">Tap Wireless debugging, then \u201cPair device with pairing code\u201d. A 6-digit code appears. Keep this screen open until the end.</string>
+    <string name="step_pair_3">Without leaving Settings, swipe down from the top of the screen to see your notifications.</string>
+    <string name="step_pair_4">Find AndroTesting\u2019s \u201cEnter the pairing code\u201d. Some phones, like Samsung, don\u2019t pop it up: look lower in the list, and if it is small, tap it or swipe down on it. Then tap Enter code and type the 6 digits.</string>
+    <string name="step_pair_5">Come back here. The first connection can take a few minutes; this step ticks itself.</string>
+    <string name="step_pair_button">Start pairing</string>
+    <string name="step_pair_retry">Start again</string>
+    <string name="pair_status_searching">Waiting for the pairing code screen\u2026</string>
+    <string name="pair_status_code">Now swipe down for your notifications and type the code into AndroTesting\u2019s.</string>
+    <string name="pair_status_pairing">Pairing\u2026</string>
+    <string name="pair_status_starting">Paired. Connecting\u2026 the first time this can take a few minutes.</string>
+    <string name="pair_status_connecting">Paired. Connecting\u2026 this can take a few minutes. Keep Wireless debugging on and stay on Wi-Fi.</string>
+    <string name="pair_status_failed">That didn\u2019t work. Make sure Wireless debugging is on and you are on Wi-Fi, then start again.</string>
+
+    <string name="pair_channel">Pairing</string>
+    <string name="pair_n_searching_title">Ready to pair</string>
+    <string name="pair_n_searching_text">In Wireless debugging, tap \u201cPair device with pairing code\u201d.</string>
+    <string name="pair_n_code_title">Enter the pairing code</string>
+    <string name="pair_n_code_text">Tap Enter code and type the 6 digits shown in Settings. Don\u2019t close Settings.</string>
+    <string name="pair_n_code_hint">6-digit code</string>
+    <string name="pair_n_enter">Enter code</string>
+    <string name="pair_n_pairing">Pairing\u2026</string>
+    <string name="pair_n_starting">Paired. Connecting AndroTesting\u2026 this can take a few minutes. You can go back to the app.</string>
+    <string name="pair_n_done_title">AndroTesting is ready</string>
+    <string name="pair_n_done_text">Pairing worked. You can close Settings and go back to the app.</string>
+    <string name="pair_n_wrong_title">That code didn\u2019t work</string>
+    <string name="pair_n_wrong_text">Check the 6 digits in Settings and try again. If the code changed, use the new one.</string>
+    <string name="pair_n_error_title">Pairing was interrupted</string>
+    <string name="pair_n_error_text">Keep the pairing code screen open in Settings and enter the code again.</string>
+    <string name="pair_n_lost_title">Pairing screen not found</string>
+    <string name="pair_n_lost_text">Open Wireless debugging, tap \u201cPair device with pairing code\u201d, then start pairing again from the app.</string>
+    <string name="pair_n_timeout_title">Pairing timed out</string>
+    <string name="pair_n_timeout_text">Open AndroTesting and tap Start pairing when you are ready.</string>
+    <string name="pair_n_start_failed_title">Paired. Still connecting</string>
+    <string name="pair_n_start_failed_text">AndroTesting keeps trying by itself. Keep Wireless debugging on and stay on Wi-Fi.</string>
+    <!-- Money: the balance, the setup bonus, cashing out -->
+    <string name="dash_balance">Your balance</string>
+    <string name="dash_paid_so_far">Paid to you so far: %1$s. Last payment on %2$s.</string>
+    <string name="offer_title">Get %1$s for setting up your phone</string>
+    <string name="offer_text">It takes about 5 minutes. When the last step is done, %1$s is added to your balance.</string>
+    <string name="offer_button">Set up and get %1$s</string>
+    <string name="offer_finish_title">Finish your setup</string>
+    <string name="offer_finish_text">There is something left to do before your phone can take tests.</string>
+    <string name="offer_finish_button">Continue setup</string>
+    <string name="setup_bonus">Finish every step and %1$s is added to your balance.</string>
+    <string name="setup_no_bonus">The setup bonus was already given to this account or phone.</string>
+    <string name="bonus_title">Your bonus is here!</string>
+    <string name="bonus_text">We added %1$s to your balance. Keep earning: you can cash out from %2$s.</string>
+    <string name="bonus_button">See my balance</string>
+    <string name="cashout">Cash out</string>
+    <string name="cashout_requested">Requested</string>
+    <string name="cashout_ok">OK</string>
+    <string name="cashout_min_title">The minimum cash-out is %1$s</string>
+    <string name="cashout_min_text">You have %1$s. Earn %2$s more, then you can cash out.</string>
+    <string name="cashout_title">Cash out %1$s?</string>
+    <string name="cashout_text">We send payments by hand, so it can take a few days. It shows under Payments once it is sent.</string>
+    <string name="cashout_failed">Couldn\u2019t send your request. Check your connection and try again.</string>
+
+    <!-- The terms -->
+    <string name="step_terms">Accept the terms</string>
+    <string name="step_terms_why">What you agree to when you host on AndroTesting:</string>
+    <string name="terms_1">Developers\u2019 apps are installed on your phone and tested on a hidden screen while it is unlocked. This uses some battery, storage and internet data. Some are installed from Google Play.</string>
+    <string name="terms_2">A developer\u2019s app may stay on your phone for up to 30 days after its test and run in the background. For example, a step counter would count your steps, and an app may show notifications.</string>
+    <string name="terms_3">You can remove any of these apps whenever you want, from your dashboard or like any other app.</string>
+    <string name="terms_4">When you sign in, we receive your name and email address from Google, to know whose earnings are whose. We also receive your phone\u2019s model and Android version, and the results and pictures of the tests on the hidden screen.</string>
+    <string name="terms_5">Your earnings are added to your balance. You can cash out from $5.00.</string>
+    <string name="terms_6">You can stop at any time by uninstalling AndroTesting.</string>
+    <string name="step_terms_button">I accept</string>
+
+    <!-- Developer options, by brand -->
+    <string name="dev_open_samsung">Tap Open About phone below, then tap Software information.</string>
+    <string name="dev_open_about">Tap Open About phone below.</string>
+    <string name="dev_open_oppo">Tap Open About phone below, then tap Version.</string>
+    <string name="dev_open_vivo">Tap Open About phone below, then tap Software information if you see it.</string>
+    <string name="dev_tap_build">Find Build number and tap it 7 times, quickly.</string>
+    <string name="dev_tap_xiaomi">Find OS version (or MIUI version) and tap it 7 times, quickly.</string>
+    <string name="dev_tap_vivo">Find Software version (or Build number) and tap it 7 times, quickly.</string>
+    <string name="dev_pin">Enter your screen lock PIN if asked. A short message says you are now a developer, or that developer mode is on.</string>
+    <string name="dev_search">Can\u2019t find it? Open Settings, tap the search icon and type \u201cbuild number\u201d.</string>
+    <string name="dev_back">Come back to this app. This step ticks itself.</string>
+    <string name="kept_explained">They stay for a while after their test, 30 days at most. Remove any of them whenever you want.</string>
+</resources>

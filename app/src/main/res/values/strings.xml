@@ -2,6 +2,8 @@
 <resources>
     <string name="app_name">AndroTesting Host</string>
     <string name="notif_channel_name">Host status</string>
+    <string name="notif_prompt_channel_name">Connection prompts</string>
+    <string name="notif_healthy">AndroTesting has started: currently earning.</string>
     <string name="notif_reconnect_title">Reconnect AndroTesting</string>
     <string name="notif_reconnect_text">Android will ask to allow wireless debugging on this network. Tap the notification, then Allow (tick \u201cAlways allow\u201d).</string>
 
@@ -38,14 +40,12 @@
     <string name="dash_payment_for">For %1$s</string>
     <string name="dash_offline_data">Couldn\u2019t load your numbers. Pull down to try again.</string>
     <string name="dash_how_title">How you earn</string>
-    <string name="dash_how_text">Developers run tests of their apps on a hidden screen of your phone while it is unlocked. You can keep using it normally. You are paid for the time your phone spends testing, and payments are sent by hand for now.</string>
+    <string name="dash_how_text">Developers test their apps on a virtual screen while your phone is unlocked. You can keep using your phone normally. Each app installed earns you 1 USD.</string>
     <string name="dash_settings">Settings</string>
     <string name="dash_setup">Setup</string>
     <string name="dash_setup_ok">All steps done</string>
     <string name="dash_setup_open">Not finished. Tap to continue</string>
     <string name="dash_account">Google account</string>
-    <string name="dash_advanced">Advanced</string>
-    <string name="dash_debug_display">Hidden screen test</string>
     <string name="minutes_short">%1$s min</string>
     <string name="hours_short">%1$s h %2$s min</string>
     <string name="under_a_minute">&lt; 1 min</string>

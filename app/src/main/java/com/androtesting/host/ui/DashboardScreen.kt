@@ -1,6 +1,5 @@
 package com.androtesting.host.ui
 
-import android.content.Intent
 import android.os.Build
 import androidx.compose.animation.core.animateIntAsState
 import androidx.compose.animation.core.tween
@@ -25,9 +24,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Info
-import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.KeyboardArrowRight
-import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -46,7 +43,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -364,8 +360,6 @@ private fun HowCard() {
 
 @Composable
 private fun SettingsCard(setupComplete: Boolean, account: String?, onOpenSetup: () -> Unit) {
-    val context = LocalContext.current
-    var advanced by rememberSaveable { mutableStateOf(false) }
     AppCard(padding = 6) {
         Row(Modifier.fillMaxWidth().clickable(onClick = onOpenSetup).padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
             Icon(if (setupComplete) Icons.Filled.CheckCircle else Icons.Filled.Warning, null,
@@ -383,15 +377,6 @@ private fun SettingsCard(setupComplete: Boolean, account: String?, onOpenSetup: 
                 Text(stringResource(R.string.dash_account), style = MaterialTheme.typography.titleSmall)
                 Muted(account)
             }
-        }
-        HorizontalDivider(color = LocalExtra.current.line)
-        Row(Modifier.fillMaxWidth().clickable { advanced = !advanced }.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(stringResource(R.string.dash_advanced), style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
-            Icon(if (advanced) Icons.Filled.KeyboardArrowUp else Icons.Filled.KeyboardArrowDown, null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
-        }
-        if (advanced) {
-            TextButton(onClick = { context.startActivity(Intent(context, com.androtesting.host.display.HiddenDisplayActivity::class.java)) },
-                modifier = Modifier.padding(horizontal = 4.dp)) { Text(stringResource(R.string.dash_debug_display)) }
         }
     }
 }
